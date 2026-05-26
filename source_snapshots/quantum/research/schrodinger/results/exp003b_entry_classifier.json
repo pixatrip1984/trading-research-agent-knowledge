@@ -1,0 +1,89 @@
+{
+  "dataset_stats": {
+    "n": 160,
+    "pct_pos": 0.5563
+  },
+  "folds": [
+    {
+      "fold": "A",
+      "n_train": 61,
+      "n_test": 24,
+      "auc_lr": 0.5035,
+      "auc_gb": 0.5385,
+      "pnl_v4_baseline": 23.28,
+      "pnl_gb_top50pct": 3.18,
+      "pnl_gb_top25pct": 25.36,
+      "pnl_lr_top50pct": -12.6,
+      "top_features_gb": {
+        "qdrift_336": 0.0755,
+        "quantum_drift": 0.0392,
+        "b_price": 0.007,
+        "mom_24": 0.0056,
+        "lz_price": 0.0042
+      }
+    },
+    {
+      "fold": "B",
+      "n_train": 85,
+      "n_test": 28,
+      "auc_lr": 0.6198,
+      "auc_gb": 0.7135,
+      "pnl_v4_baseline": 30.29,
+      "pnl_gb_top50pct": 133.61,
+      "pnl_gb_top25pct": 21.25,
+      "pnl_lr_top50pct": 38.09,
+      "top_features_gb": {
+        "quantum_drift": 0.1156,
+        "qdrift_168": 0.1073,
+        "qdrift_48": 0.0927,
+        "qdrift_336": 0.0625,
+        "k_t_rel": 0.0615
+      }
+    },
+    {
+      "fold": "C",
+      "n_train": 113,
+      "n_test": 38,
+      "auc_lr": 0.6218,
+      "auc_gb": 0.6955,
+      "pnl_v4_baseline": 343.47,
+      "pnl_gb_top50pct": 263.13,
+      "pnl_gb_top25pct": 181.31,
+      "pnl_lr_top50pct": 252.89,
+      "top_features_gb": {
+        "quantum_drift": 0.1609,
+        "lz_min_168": 0.0872,
+        "mom_24": 0.0859,
+        "qdrift_336": 0.084,
+        "vol_ratio": 0.0359
+      }
+    },
+    {
+      "fold": "D",
+      "n_train": 151,
+      "n_test": 9,
+      "auc_lr": 0.7778,
+      "auc_gb": 0.7778,
+      "pnl_v4_baseline": -75.43,
+      "pnl_gb_top50pct": -27.49,
+      "pnl_gb_top25pct": 37.71,
+      "pnl_lr_top50pct": -33.71,
+      "top_features_gb": {
+        "quantum_drift": 0.1444,
+        "lz_min_168": 0.1222,
+        "eq_velocity": 0.0889,
+        "qdrift_336": 0.0444,
+        "k_t_rel": 0.0333
+      }
+    }
+  ],
+  "global_stats": {
+    "mean_auc_gb": 0.6813,
+    "total_v4_baseline": 321.61,
+    "total_gb_top50": 372.43,
+    "total_gb_top25": 265.63,
+    "folds_improved_50": 2,
+    "folds_improved_75": 2,
+    "decision": "INVESTIGAR \u2192 se\u00f1al d\u00e9bil; probar con m\u00e1s datos (cross-asset) o ventanas distintas"
+  }
+}

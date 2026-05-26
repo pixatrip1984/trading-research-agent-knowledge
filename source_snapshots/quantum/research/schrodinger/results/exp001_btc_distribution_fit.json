@@ -1,0 +1,91 @@
+{
+  "by_year": {
+    "2021": {
+      "n": 8746,
+      "gauss_ll": 28591.6,
+      "laplace_ll": 29703.99,
+      "student_t_ll": 29644.99,
+      "student_t_df": 4.54,
+      "gauss_aic": -57179.2,
+      "laplace_aic": -59403.97,
+      "student_t_aic": -59283.98,
+      "winner": "Laplace"
+    },
+    "2022": {
+      "n": 8760,
+      "gauss_ll": 31273.13,
+      "laplace_ll": 32967.35,
+      "student_t_ll": 32703.5,
+      "student_t_df": 4.54,
+      "gauss_aic": -62542.26,
+      "laplace_aic": -65930.7,
+      "student_t_aic": -65401.0,
+      "winner": "Laplace"
+    },
+    "2023": {
+      "n": 8759,
+      "gauss_ll": 34821.72,
+      "laplace_ll": 37024.01,
+      "student_t_ll": 36700.8,
+      "student_t_df": 4.5,
+      "gauss_aic": -69639.44,
+      "laplace_aic": -74044.02,
+      "student_t_aic": -73395.61,
+      "winner": "Laplace"
+    },
+    "2024": {
+      "n": 8784,
+      "gauss_ll": 33051.04,
+      "laplace_ll": 34324.34,
+      "student_t_ll": 34173.33,
+      "student_t_df": 4.78,
+      "gauss_aic": -66098.07,
+      "laplace_aic": -68644.67,
+      "student_t_aic": -68340.67,
+      "winner": "Laplace"
+    },
+    "2025": {
+      "n": 8760,
+      "gauss_ll": 34433.28,
+      "laplace_ll": 35864.54,
+      "student_t_ll": 35736.55,
+      "student_t_df": 4.5,
+      "gauss_aic": -68862.55,
+      "laplace_aic": -71725.09,
+      "student_t_aic": -71467.1,
+      "winner": "Laplace"
+    },
+    "2026": {
+      "n": 2760,
+      "gauss_ll": 10590.64,
+      "laplace_ll": 10935.0,
+      "student_t_ll": 10891.67,
+      "student_t_df": 4.92,
+      "gauss_aic": -21177.28,
+      "laplace_aic": -21866.01,
+      "student_t_aic": -21777.34,
+      "winner": "Laplace"
+    }
+  },
+  "rolling": {
+    "30d": {
+      "pct_laplace_wins": 100.0,
+      "n_windows": 126,
+      "mean_ll_diff_laplace_minus_gauss": 104.7
+    },
+    "90d": {
+      "pct_laplace_wins": 100.0,
+      "n_windows": 122,
+      "mean_ll_diff_laplace_minus_gauss": 353.7
+    },
+    "180d": {
+      "pct_laplace_wins": 100.0,
+      "n_windows": 116,
+      "mean_ll_diff_laplace_minus_gauss": 739.7
+    }
+  },
+  "global": {
+    "gauss_sig": 0.00635151,
+    "laplace_b": 0.00394649
+  }
+}

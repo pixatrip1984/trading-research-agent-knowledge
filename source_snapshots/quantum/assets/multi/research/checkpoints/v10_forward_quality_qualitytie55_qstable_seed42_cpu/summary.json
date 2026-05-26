@@ -1,0 +1,29 @@
+{
+  "version": "v10_forward_quality_qualitytie55_qstable_seed42_cpu",
+  "buy_thr": 0.85,
+  "sell_thr": 0.95,
+  "arch": "v10",
+  "sim_mode": "position",
+  "hold_bars": 12,
+  "select_mode": "stable_prod",
+  "threshold_mode": "quantile",
+  "best_val_metric": 662.5607,
+  "status": "accepted",
+  "select_quality": {
+    "ppt_weight": 25.0,
+    "pf_weight": 10.0,
+    "consensus_penalty": 500.0
+  },
+  "test": {
+    "pnl": 60.4566,
+    "n_trades": 62,
+    "win_rate": 40.32,
+    "profit_factor": 1.2748
+  },
+  "recent": {
+    "pnl": -14.2345,
+    "n_trades": 56,
+    "win_rate": 37.5,
+    "profit_factor": 0.9168
+  }
+}

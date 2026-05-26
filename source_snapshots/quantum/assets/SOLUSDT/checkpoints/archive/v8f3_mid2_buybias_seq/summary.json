@@ -1,0 +1,41 @@
+{
+  "version": "v8f3_mid2_buybias_seq",
+  "dir_thr": 0.45,
+  "mag_thr": 0.55,
+  "test": {
+    "pnl": -23.553036868736456,
+    "n_trades": 97,
+    "win_rate": 34.02061855670103,
+    "profit_factor": 0.5058334262746323
+  },
+  "recent": {
+    "pnl": -0.036272360292628036,
+    "n_trades": 2,
+    "win_rate": 50.0,
+    "profit_factor": 0.9013100714319223
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  },
+  "arch": {
+    "seq_len": 72,
+    "gru_hidden": 32,
+    "n_experts": 2
+  },
+  "regime_cols": [
+    "sigma_24h",
+    "trend_strength_24h",
+    "hour_sin_gate",
+    "hour_cos_gate",
+    "bb_width",
+    "vol_expansion_ratio",
+    "volume_regime",
+    "bb_pos_gate",
+    "price_pos_288_gate"
+  ]
+}

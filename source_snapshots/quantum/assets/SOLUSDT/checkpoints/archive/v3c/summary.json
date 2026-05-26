@@ -1,0 +1,16 @@
+{
+  "version": "3c",
+  "n_features": 22,
+  "il_acc": 0.5385832842968163,
+  "il_f1": 0.4740993104320052,
+  "rl_acc": 0.31422600085222085,
+  "rl_f1": 0.30486773428610836,
+  "expert_pnl": 2683.356328087948,
+  "best_il_thr": 0.6,
+  "best_il_pnl": 0.0,
+  "best_rl_thr": 0.6,
+  "best_rl_pnl": 0.0,
+  "il_pct_expert": 0.0,
+  "rl_pct_expert": 0.0,
+  "rl_improvement": 0.0
+}

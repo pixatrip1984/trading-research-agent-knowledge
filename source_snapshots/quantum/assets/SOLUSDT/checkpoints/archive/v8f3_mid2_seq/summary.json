@@ -1,0 +1,41 @@
+{
+  "version": "v8f3_mid2_seq",
+  "dir_thr": 0.35,
+  "mag_thr": 0.55,
+  "test": {
+    "pnl": 3.717008604886473,
+    "n_trades": 142,
+    "win_rate": 45.07042253521127,
+    "profit_factor": 1.0731805086355248
+  },
+  "recent": {
+    "pnl": -0.6769584859247288,
+    "n_trades": 3,
+    "win_rate": 33.33333333333333,
+    "profit_factor": 0.05868539460161214
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  },
+  "arch": {
+    "seq_len": 72,
+    "gru_hidden": 32,
+    "n_experts": 2
+  },
+  "regime_cols": [
+    "sigma_24h",
+    "trend_strength_24h",
+    "hour_sin_gate",
+    "hour_cos_gate",
+    "bb_width",
+    "vol_expansion_ratio",
+    "volume_regime",
+    "bb_pos_gate",
+    "price_pos_288_gate"
+  ]
+}

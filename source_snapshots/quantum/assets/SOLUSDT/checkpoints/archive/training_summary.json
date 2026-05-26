@@ -1,0 +1,13 @@
+{
+  "test_accuracy": 0.5276464500943531,
+  "test_f1_macro": 0.4487172476406707,
+  "expert_pnl": 3067.59991318901,
+  "expert_trades": 2511,
+  "expert_winrate": 96.01752289924332,
+  "best_threshold": 0.6,
+  "best_model_pnl": 0.0,
+  "best_model_trades": 0,
+  "best_model_winrate": 0.0,
+  "pct_of_expert": 0.0,
+  "hold_baseline_pnl": 0.0
+}

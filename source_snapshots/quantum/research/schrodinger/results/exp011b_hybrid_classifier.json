@@ -1,0 +1,64 @@
+{
+  "fold_detail": [
+    {
+      "fold": "A",
+      "pnl_v5b": 26.92,
+      "pnl_uni_long": 16.51,
+      "pnl_uni_short": 10.41,
+      "pnl_dir_long": 10.26,
+      "pnl_dir_short": 66.91,
+      "pnl_configA": 83.42,
+      "pnl_configB": 20.67,
+      "auc_unified": 0.5385,
+      "auc_long_dir": 0.6198,
+      "auc_short_dir": 0.5
+    },
+    {
+      "fold": "B",
+      "pnl_v5b": 83.95,
+      "pnl_uni_long": 46.74,
+      "pnl_uni_short": 37.21,
+      "pnl_dir_long": 74.17,
+      "pnl_dir_short": 74.72,
+      "pnl_configA": 121.46,
+      "pnl_configB": 111.38,
+      "auc_unified": 0.7135,
+      "auc_long_dir": 0.6429,
+      "auc_short_dir": 0.7333
+    },
+    {
+      "fold": "C",
+      "pnl_v5b": 456.63,
+      "pnl_uni_long": 337.96,
+      "pnl_uni_short": 118.67,
+      "pnl_dir_long": 260.39,
+      "pnl_dir_short": 143.51,
+      "pnl_configA": 481.47,
+      "pnl_configB": 379.06,
+      "auc_unified": 0.6955,
+      "auc_long_dir": 0.4211,
+      "auc_short_dir": 0.5
+    },
+    {
+      "fold": "D",
+      "pnl_v5b": -75.21,
+      "pnl_uni_long": -88.64,
+      "pnl_uni_short": 13.43,
+      "pnl_dir_long": -85.14,
+      "pnl_dir_short": -1.08,
+      "pnl_configA": -89.71,
+      "pnl_configB": -71.71,
+      "auc_unified": 0.7778,
+      "auc_long_dir": 0.5,
+      "auc_short_dir": 1.0
+    }
+  ],
+  "totals": {
+    "v5b": 492.29,
+    "hybrid_A": 596.64,
+    "hybrid_B": 439.39
+  },
+  "n_imp_A": 3,
+  "n_imp_B": 2,
+  "decision": "CONFIRMADO \u2705 \u2014 Config A (LONG-uni + SHORT-dir) mejora v5b en +104.35 (3/4 folds). Promover a v6_hybrid."
+}

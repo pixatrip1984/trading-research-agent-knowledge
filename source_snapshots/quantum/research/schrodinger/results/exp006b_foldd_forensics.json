@@ -1,0 +1,124 @@
+{
+  "experiment": "EXP-006b",
+  "fold_D_entries": 9,
+  "fold_D_pnl": -75.43,
+  "fold_D_wr": 0.3333,
+  "fold_D_long_pnl": -68.14,
+  "fold_D_short_pnl": -7.29,
+  "feature_analysis": {
+    "lz_price": {
+      "D_mean": -0.5368,
+      "D_std": 1.7405,
+      "other_mean": -0.9427,
+      "other_std": 1.6318,
+      "ks_stat": 0.3326,
+      "ks_p": 0.2424
+    },
+    "eq_velocity": {
+      "D_mean": 0.0163,
+      "D_std": 0.1258,
+      "other_mean": -0.0189,
+      "other_std": 0.1182,
+      "ks_stat": 0.2877,
+      "ks_p": 0.403
+    },
+    "quantum_drift": {
+      "D_mean": 0.2083,
+      "D_std": 0.6207,
+      "other_mean": 0.3802,
+      "other_std": 1.481,
+      "ks_stat": 0.245,
+      "ks_p": 0.6039
+    },
+    "vol_ratio": {
+      "D_mean": 1.0441,
+      "D_std": 0.2398,
+      "other_mean": 1.0257,
+      "other_std": 0.3094,
+      "ks_stat": 0.1928,
+      "ks_p": 0.8519
+    },
+    "V_qho": {
+      "D_mean": 1.6588,
+      "D_std": 0.2543,
+      "other_mean": 1.7758,
+      "other_std": 0.4686,
+      "ks_stat": 0.2119,
+      "ks_p": 0.7663
+    },
+    "b_price": {
+      "D_mean": 743.2448,
+      "D_std": 222.3021,
+      "other_mean": 709.429,
+      "other_std": 507.5758,
+      "ks_stat": 0.4187,
+      "ks_p": 0.0732
+    },
+    "k_t_rel": {
+      "D_mean": 1.672,
+      "D_std": 0.4112,
+      "other_mean": 1.4517,
+      "other_std": 0.4264,
+      "ks_stat": 0.3157,
+      "ks_p": 0.2975
+    },
+    "qdrift_48": {
+      "D_mean": -0.6222,
+      "D_std": 0.7429,
+      "other_mean": -0.6834,
+      "other_std": 0.8032,
+      "ks_stat": 0.1832,
+      "ks_p": 0.8882
+    },
+    "qdrift_168": {
+      "D_mean": 0.0145,
+      "D_std": 0.9215,
+      "other_mean": -0.1049,
+      "other_std": 0.6932,
+      "ks_stat": 0.284,
+      "ks_p": 0.422
+    },
+    "qdrift_336": {
+      "D_mean": -0.0091,
+      "D_std": 1.1239,
+      "other_mean": 0.0722,
+      "other_std": 0.9947,
+      "ks_stat": 0.156,
+      "ks_p": 0.9641
+    },
+    "mom_24": {
+      "D_mean": -0.0061,
+      "D_std": 0.0195,
+      "other_mean": -0.0164,
+      "other_std": 0.0352,
+      "ks_stat": 0.245,
+      "ks_p": 0.6039
+    },
+    "mom_168": {
+      "D_mean": -0.0042,
+      "D_std": 0.0401,
+      "other_mean": -0.0061,
+      "other_std": 0.0391,
+      "ks_stat": 0.2708,
+      "ks_p": 0.4813
+    },
+    "lz_min_24": {
+      "D_mean": -1.4172,
+      "D_std": 0.5174,
+      "other_mean": -1.703,
+      "other_std": 0.5031,
+      "ks_stat": 0.3723,
+      "ks_p": 0.1449
+    },
+    "lz_min_168": {
+      "D_mean": -1.7829,
+      "D_std": 0.7257,
+      "other_mean": -2.1816,
+      "other_std": 0.6094,
+      "ks_stat": 0.284,
+      "ks_p": 0.422
+    }
+  },
+  "filter_candidates": [],
+  "decision": "Fold D no discriminable con features actuales \u2014 aceptar como residual"
+}

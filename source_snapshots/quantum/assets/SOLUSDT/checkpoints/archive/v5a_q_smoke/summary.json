@@ -1,0 +1,17 @@
+{
+  "version": "v5a_q_smoke",
+  "seq_len": 48,
+  "trade_pre": 4,
+  "trade_post": 2,
+  "best_val_f1": 0.35536789998728135,
+  "best_wr_strategy": "v5a_q_smoke",
+  "best_wr_thr": 0.45,
+  "best_wr_test": 46.42857142857143,
+  "best_wr_pnl": -3.2753590423740775,
+  "best_pnl_strategy": "Ens v5a_q_smoke(0.10)+v3m",
+  "best_pnl_thr": 0.61,
+  "best_pnl_test": 0.0,
+  "best_pnl_wr": 0.0,
+  "expert_test_pnl": 230.0794743412141,
+  "expert_test_wr": 84.16075650118204
+}

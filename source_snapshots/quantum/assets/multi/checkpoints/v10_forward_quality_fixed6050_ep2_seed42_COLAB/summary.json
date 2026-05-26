@@ -1,0 +1,29 @@
+{
+  "version": "v10_forward_quality_fixed6050_ep2_seed41_gpu",
+  "buy_thr": 0.6,
+  "sell_thr": 0.5,
+  "arch": "v10",
+  "sim_mode": "position",
+  "hold_bars": 12,
+  "select_mode": "forward_prod",
+  "threshold_mode": "absolute",
+  "best_val_metric": 1150.0718,
+  "status": "accepted",
+  "select_quality": {
+    "ppt_weight": 0.0,
+    "pf_weight": 0.0,
+    "consensus_penalty": 0.0
+  },
+  "test": {
+    "pnl": 237.3581,
+    "n_trades": 190,
+    "win_rate": 50.0,
+    "profit_factor": 1.3016
+  },
+  "recent": {
+    "pnl": 37.0401,
+    "n_trades": 14,
+    "win_rate": 50.0,
+    "profit_factor": 1.7965
+  }
+}

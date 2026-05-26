@@ -1,0 +1,80 @@
+{
+  "version": "v6b_side_bal8",
+  "best_buy_thr": 0.67,
+  "best_sell_thr": 0.63,
+  "val": {
+    "pnl": 10.171697484963659,
+    "n_trades": 58,
+    "win_rate": 44.827586206896555,
+    "profit_factor": 2.162696084879568
+  },
+  "test": {
+    "pnl": 0.010039057672486251,
+    "n_trades": 32,
+    "win_rate": 50.0,
+    "profit_factor": 1.0018581090472343
+  },
+  "recent": {
+    "pnl": 0.44923488078455875,
+    "n_trades": 6,
+    "win_rate": 66.66666666666666,
+    "profit_factor": 1.9894797968569218
+  },
+  "strong_only_test": {
+    "pnl": 0.055069324112309914,
+    "n_trades": 12,
+    "win_rate": 58.333333333333336,
+    "profit_factor": 1.0220532799569926
+  },
+  "weak_raw_test": {
+    "pnl": -15.379179104914954,
+    "n_trades": 174,
+    "win_rate": 41.95402298850575,
+    "profit_factor": 0.5296145673246838
+  },
+  "config": {
+    "strong_buy": 0.54,
+    "strong_sell": 0.46,
+    "weak_buy": 0.3,
+    "weak_sell": 0.34,
+    "mid_thr": 0.1,
+    "long_thr": 0.1,
+    "mid_win": 6,
+    "long_win": 12,
+    "short_forward": 12,
+    "short_x": 0.005,
+    "long_forward": 24,
+    "long_x": 0.009,
+    "short_pos_min": 0.3,
+    "long_pos_min": 0.5,
+    "recency_lambda": 0.6,
+    "feature_cols": [
+      "v3m_score",
+      "score_abs",
+      "m3",
+      "m6",
+      "m12",
+      "m24",
+      "slope_3_12",
+      "slope_6_24",
+      "s6",
+      "s12",
+      "gap_buy_strong",
+      "gap_sell_strong",
+      "bb_pos",
+      "price_pos_288",
+      "rsi_14",
+      "ret_1",
+      "ret_6",
+      "ret_12",
+      "ret_24",
+      "ret_48",
+      "vol_12",
+      "vol_48",
+      "vol_z50",
+      "delta_ratio",
+      "close_pos_score",
+      "close_neg_score"
+    ]
+  }
+}

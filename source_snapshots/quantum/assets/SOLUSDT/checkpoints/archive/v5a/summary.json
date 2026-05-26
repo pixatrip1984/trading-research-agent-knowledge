@@ -1,0 +1,17 @@
+{
+  "version": "5a",
+  "seq_len": 48,
+  "trade_pre": 4,
+  "trade_post": 2,
+  "best_val_f1": 0.45078882504454193,
+  "best_wr_strategy": "Ens v5a(0.20)+v3m",
+  "best_wr_thr": 0.58,
+  "best_wr_test": 50.0,
+  "best_wr_pnl": -1.0877935035513815,
+  "best_pnl_strategy": "Ens v5a(0.10)+v3m",
+  "best_pnl_thr": 0.635,
+  "best_pnl_test": 0.0,
+  "best_pnl_wr": 0.0,
+  "expert_test_pnl": 396.8024304047683,
+  "expert_test_wr": 86.19246861924687
+}

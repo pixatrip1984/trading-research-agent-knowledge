@@ -1,0 +1,10 @@
+{
+  "version": "3m",
+  "best_strategy": "Ens w=0.8(v3i)",
+  "test_pnl_clean": 11.889902618284395,
+  "test_wr_clean": 72.3404255319149,
+  "test_pf_clean": 1.7818893613501632,
+  "test_n_trades": 47,
+  "val_threshold": "0.67",
+  "expert_test_pnl": 2683.356328087948
+}

@@ -1,0 +1,79 @@
+{
+  "folds": [
+    {
+      "fold": "A",
+      "n_train": 61,
+      "n_test": 24,
+      "auc_gb": 0.5385,
+      "pnl_v4_baseline": 23.28,
+      "pnl_v5_prob_wt": 24.49,
+      "pnl_bin50": 3.18,
+      "delta_v5_v4": 1.21,
+      "prob_sep": 0.0349
+    },
+    {
+      "fold": "B",
+      "n_train": 85,
+      "n_test": 28,
+      "auc_gb": 0.7135,
+      "pnl_v4_baseline": 30.29,
+      "pnl_v5_prob_wt": 76.63,
+      "pnl_bin50": 120.19,
+      "delta_v5_v4": 46.34,
+      "prob_sep": 0.1365
+    },
+    {
+      "fold": "C",
+      "n_train": 113,
+      "n_test": 38,
+      "auc_gb": 0.6955,
+      "pnl_v4_baseline": 343.47,
+      "pnl_v5_prob_wt": 418.88,
+      "pnl_bin50": 281.62,
+      "delta_v5_v4": 75.41,
+      "prob_sep": 0.1436
+    },
+    {
+      "fold": "D",
+      "n_train": 151,
+      "n_test": 9,
+      "auc_gb": 0.7778,
+      "pnl_v4_baseline": -75.43,
+      "pnl_v5_prob_wt": -68.94,
+      "pnl_bin50": -51.02,
+      "delta_v5_v4": 6.49,
+      "prob_sep": 0.1722
+    }
+  ],
+  "config": {
+    "w_equil": 168,
+    "w_laplace": 48,
+    "z_entry": 1.6,
+    "z_exit": 0.3,
+    "z_sl": 1.5,
+    "vol_cap": 2.5,
+    "tunnel_bars": 6,
+    "tunnel_thr": 2.5,
+    "drift_thr": 1.5,
+    "w_trend": 720,
+    "eq_vel_thr": 0.2,
+    "eq_vel_win": 24,
+    "short_mom_thr": 0.5,
+    "w_mom": 48
+  },
+  "sizing_params": {
+    "prob_ref": 0.6,
+    "min_mult": 0.25,
+    "max_mult": 2.0
+  },
+  "global_stats": {
+    "mean_auc_gb": 0.6813,
+    "total_v4": 321.61,
+    "total_v5": 451.05,
+    "delta_total": 129.44,
+    "folds_pos_v4": 3,
+    "folds_pos_v5": 3,
+    "folds_improved": 4,
+    "decision": "CONFIRMADO \u2014 v5 prob-weighted sizing mejora v4 en total y en mayor\u00eda de folds. Promover como se\u00f1al para an\u00e1lisis en vivo."
+  }
+}

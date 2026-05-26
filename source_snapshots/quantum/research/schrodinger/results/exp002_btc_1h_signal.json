@@ -1,0 +1,583 @@
+{
+  "exp001": {
+    "by_year": {
+      "2021": {
+        "n": 8746,
+        "gauss_ll": 28591.6,
+        "laplace_ll": 29703.99,
+        "student_t_ll": 29644.99,
+        "student_t_df": 4.54,
+        "gauss_aic": -57179.2,
+        "laplace_aic": -59403.97,
+        "student_t_aic": -59283.98,
+        "winner": "Laplace"
+      },
+      "2022": {
+        "n": 8760,
+        "gauss_ll": 31273.13,
+        "laplace_ll": 32967.35,
+        "student_t_ll": 32703.5,
+        "student_t_df": 4.54,
+        "gauss_aic": -62542.26,
+        "laplace_aic": -65930.7,
+        "student_t_aic": -65401.0,
+        "winner": "Laplace"
+      },
+      "2023": {
+        "n": 8759,
+        "gauss_ll": 34821.72,
+        "laplace_ll": 37024.01,
+        "student_t_ll": 36700.8,
+        "student_t_df": 4.5,
+        "gauss_aic": -69639.44,
+        "laplace_aic": -74044.02,
+        "student_t_aic": -73395.61,
+        "winner": "Laplace"
+      },
+      "2024": {
+        "n": 8784,
+        "gauss_ll": 33051.04,
+        "laplace_ll": 34324.34,
+        "student_t_ll": 34173.33,
+        "student_t_df": 4.78,
+        "gauss_aic": -66098.07,
+        "laplace_aic": -68644.67,
+        "student_t_aic": -68340.67,
+        "winner": "Laplace"
+      },
+      "2025": {
+        "n": 8760,
+        "gauss_ll": 34433.28,
+        "laplace_ll": 35864.54,
+        "student_t_ll": 35736.55,
+        "student_t_df": 4.5,
+        "gauss_aic": -68862.55,
+        "laplace_aic": -71725.09,
+        "student_t_aic": -71467.1,
+        "winner": "Laplace"
+      },
+      "2026": {
+        "n": 2760,
+        "gauss_ll": 10590.64,
+        "laplace_ll": 10935.0,
+        "student_t_ll": 10891.67,
+        "student_t_df": 4.92,
+        "gauss_aic": -21177.28,
+        "laplace_aic": -21866.01,
+        "student_t_aic": -21777.34,
+        "winner": "Laplace"
+      }
+    },
+    "rolling": {
+      "30d": {
+        "pct_laplace_wins": 100.0,
+        "n_windows": 126,
+        "mean_ll_diff_laplace_minus_gauss": 104.7
+      },
+      "90d": {
+        "pct_laplace_wins": 100.0,
+        "n_windows": 122,
+        "mean_ll_diff_laplace_minus_gauss": 353.7
+      },
+      "180d": {
+        "pct_laplace_wins": 100.0,
+        "n_windows": 116,
+        "mean_ll_diff_laplace_minus_gauss": 739.7
+      }
+    },
+    "global": {
+      "gauss_sig": 0.00635151,
+      "laplace_b": 0.00394649
+    }
+  },
+  "exp002": {
+    "defaults_wf": [
+      {
+        "fold": "A",
+        "period": "2023-01-01 \u2192 2023-12-31",
+        "n_bars": 8736,
+        "btc_pct": 156.3,
+        "quantum": {
+          "pnl": 23.75,
+          "n_trades": 42,
+          "win_rate": 50.0,
+          "max_dd": 92.12
+        },
+        "buyhold": {
+          "pnl": 1560.07,
+          "n_trades": 1,
+          "win_rate": 100.0
+        },
+        "random": {
+          "pnl": 767.05,
+          "n_trades": 42,
+          "win_rate": 57.1,
+          "max_dd": 176.87
+        },
+        "bollinger": {
+          "pnl": -435.09,
+          "n_trades": 215,
+          "win_rate": 41.9,
+          "max_dd": 571.99
+        },
+        "momentum": {
+          "pnl": 99.67,
+          "n_trades": 329,
+          "win_rate": 11.6,
+          "max_dd": 490.66
+        }
+      },
+      {
+        "fold": "B",
+        "period": "2024-01-01 \u2192 2024-12-31",
+        "n_bars": 8761,
+        "btc_pct": 117.7,
+        "quantum": {
+          "pnl": -368.98,
+          "n_trades": 55,
+          "win_rate": 30.9,
+          "max_dd": 383.06
+        },
+        "buyhold": {
+          "pnl": 1173.95,
+          "n_trades": 1,
+          "win_rate": 100.0
+        },
+        "random": {
+          "pnl": 264.35,
+          "n_trades": 55,
+          "win_rate": 47.3,
+          "max_dd": 291.28
+        },
+        "bollinger": {
+          "pnl": -765.35,
+          "n_trades": 165,
+          "win_rate": 37.0,
+          "max_dd": 926.43
+        },
+        "momentum": {
+          "pnl": 321.68,
+          "n_trades": 331,
+          "win_rate": 13.3,
+          "max_dd": 288.63
+        }
+      },
+      {
+        "fold": "C",
+        "period": "2025-01-01 \u2192 2025-12-31",
+        "n_bars": 8737,
+        "btc_pct": -6.5,
+        "quantum": {
+          "pnl": 302.17,
+          "n_trades": 66,
+          "win_rate": 50.0,
+          "max_dd": 97.73
+        },
+        "buyhold": {
+          "pnl": -66.22,
+          "n_trades": 1,
+          "win_rate": 0.0
+        },
+        "random": {
+          "pnl": 253.84,
+          "n_trades": 66,
+          "win_rate": 48.5,
+          "max_dd": 125.96
+        },
+        "bollinger": {
+          "pnl": 20.26,
+          "n_trades": 173,
+          "win_rate": 47.4,
+          "max_dd": 417.88
+        },
+        "momentum": {
+          "pnl": -987.67,
+          "n_trades": 372,
+          "win_rate": 14.0,
+          "max_dd": 1031.9
+        }
+      },
+      {
+        "fold": "D",
+        "period": "2026-01-01 \u2192 2026-04-25",
+        "n_bars": 2737,
+        "btc_pct": -11.8,
+        "quantum": {
+          "pnl": -31.53,
+          "n_trades": 20,
+          "win_rate": 35.0,
+          "max_dd": 109.23
+        },
+        "buyhold": {
+          "pnl": -118.95,
+          "n_trades": 1,
+          "win_rate": 0.0
+        },
+        "random": {
+          "pnl": 221.04,
+          "n_trades": 20,
+          "win_rate": 45.0,
+          "max_dd": 42.48
+        },
+        "bollinger": {
+          "pnl": -75.23,
+          "n_trades": 50,
+          "win_rate": 50.0,
+          "max_dd": 317.4
+        },
+        "momentum": {
+          "pnl": 6.74,
+          "n_trades": 104,
+          "win_rate": 16.3,
+          "max_dd": 253.55
+        }
+      }
+    ],
+    "best_config": {
+      "w_equil": 720,
+      "w_laplace": 336,
+      "z_entry": 1.2,
+      "z_exit": 0.0,
+      "z_sl": 2.0,
+      "drift_thr": 2.0,
+      "w_trend": 720,
+      "tunnel_bars": 24,
+      "vol_cap": 2.5
+    },
+    "best_score": 1634.07,
+    "best_wf": [
+      {
+        "fold": "A",
+        "period": "2023-01-01 \u2192 2023-12-31",
+        "n_bars": 8736,
+        "btc_pct": 156.3,
+        "quantum": {
+          "pnl": -187.89,
+          "n_trades": 37,
+          "win_rate": 35.1,
+          "max_dd": 202.03
+        },
+        "buyhold": {
+          "pnl": 1560.07,
+          "n_trades": 1,
+          "win_rate": 100.0
+        },
+        "random": {
+          "pnl": -39.87,
+          "n_trades": 37,
+          "win_rate": 43.2,
+          "max_dd": 264.15
+        },
+        "bollinger": {
+          "pnl": -773.1,
+          "n_trades": 143,
+          "win_rate": 32.2,
+          "max_dd": 823.28
+        },
+        "momentum": {
+          "pnl": 605.97,
+          "n_trades": 150,
+          "win_rate": 9.3,
+          "max_dd": 307.79
+        }
+      },
+      {
+        "fold": "B",
+        "period": "2024-01-01 \u2192 2024-12-31",
+        "n_bars": 8761,
+        "btc_pct": 117.7,
+        "quantum": {
+          "pnl": 261.66,
+          "n_trades": 39,
+          "win_rate": 48.7,
+          "max_dd": 181.91
+        },
+        "buyhold": {
+          "pnl": 1173.95,
+          "n_trades": 1,
+          "win_rate": 100.0
+        },
+        "random": {
+          "pnl": -166.55,
+          "n_trades": 39,
+          "win_rate": 51.3,
+          "max_dd": 242.75
+        },
+        "bollinger": {
+          "pnl": -607.44,
+          "n_trades": 40,
+          "win_rate": 42.5,
+          "max_dd": 812.43
+        },
+        "momentum": {
+          "pnl": 303.37,
+          "n_trades": 149,
+          "win_rate": 10.7,
+          "max_dd": 391.38
+        }
+      },
+      {
+        "fold": "C",
+        "period": "2025-01-01 \u2192 2025-12-31",
+        "n_bars": 8737,
+        "btc_pct": -6.5,
+        "quantum": {
+          "pnl": -76.07,
+          "n_trades": 59,
+          "win_rate": 35.6,
+          "max_dd": 285.87
+        },
+        "buyhold": {
+          "pnl": -66.22,
+          "n_trades": 1,
+          "win_rate": 0.0
+        },
+        "random": {
+          "pnl": 341.16,
+          "n_trades": 59,
+          "win_rate": 55.9,
+          "max_dd": 105.86
+        },
+        "bollinger": {
+          "pnl": -17.73,
+          "n_trades": 71,
+          "win_rate": 42.3,
+          "max_dd": 273.81
+        },
+        "momentum": {
+          "pnl": -30.31,
+          "n_trades": 143,
+          "win_rate": 13.3,
+          "max_dd": 254.71
+        }
+      },
+      {
+        "fold": "D",
+        "period": "2026-01-01 \u2192 2026-04-25",
+        "n_bars": 2737,
+        "btc_pct": -11.8,
+        "quantum": {
+          "pnl": -168.07,
+          "n_trades": 16,
+          "win_rate": 31.2,
+          "max_dd": 180.74
+        },
+        "buyhold": {
+          "pnl": -118.95,
+          "n_trades": 1,
+          "win_rate": 0.0
+        },
+        "random": {
+          "pnl": -230.57,
+          "n_trades": 16,
+          "win_rate": 31.2,
+          "max_dd": 230.57
+        },
+        "bollinger": {
+          "pnl": -178.04,
+          "n_trades": 11,
+          "win_rate": 54.5,
+          "max_dd": 315.56
+        },
+        "momentum": {
+          "pnl": -30.23,
+          "n_trades": 74,
+          "win_rate": 6.8,
+          "max_dd": 262.73
+        }
+      }
+    ],
+    "grid_top10": [
+      {
+        "score": 1634.07,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.2,
+        "z_exit": 0.0,
+        "z_sl": 2.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 39,
+        "val_wr": 48.7,
+        "val_pnl": 261.66,
+        "test_n": 59,
+        "test_wr": 35.6,
+        "test_pnl": -76.07,
+        "rec_n": 16,
+        "rec_wr": 31.2,
+        "rec_pnl": -170.29
+      },
+      {
+        "score": 1634.07,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.2,
+        "z_exit": 0.0,
+        "z_sl": 1.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 39,
+        "val_wr": 48.7,
+        "val_pnl": 261.66,
+        "test_n": 59,
+        "test_wr": 35.6,
+        "test_pnl": -76.07,
+        "rec_n": 16,
+        "rec_wr": 31.2,
+        "rec_pnl": -170.29
+      },
+      {
+        "score": 1626.07,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.2,
+        "z_exit": 0.3,
+        "z_sl": 2.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 45,
+        "val_wr": 55.6,
+        "val_pnl": 242.4,
+        "test_n": 63,
+        "test_wr": 39.7,
+        "test_pnl": -101.18,
+        "rec_n": 19,
+        "rec_wr": 42.1,
+        "rec_pnl": -115.63
+      },
+      {
+        "score": 1626.07,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.2,
+        "z_exit": 0.3,
+        "z_sl": 1.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 45,
+        "val_wr": 55.6,
+        "val_pnl": 242.4,
+        "test_n": 63,
+        "test_wr": 39.7,
+        "test_pnl": -101.18,
+        "rec_n": 19,
+        "rec_wr": 42.1,
+        "rec_pnl": -115.63
+      },
+      {
+        "score": 1281.28,
+        "w_equil": 336,
+        "w_laplace": 336,
+        "z_entry": 1.2,
+        "z_exit": 0.0,
+        "z_sl": 1.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 58,
+        "val_wr": 43.1,
+        "val_pnl": 168.24,
+        "test_n": 78,
+        "test_wr": 43.6,
+        "test_pnl": -15.09,
+        "rec_n": 21,
+        "rec_wr": 33.3,
+        "rec_pnl": -205.37
+      },
+      {
+        "score": 1281.28,
+        "w_equil": 336,
+        "w_laplace": 336,
+        "z_entry": 1.2,
+        "z_exit": 0.0,
+        "z_sl": 2.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 58,
+        "val_wr": 43.1,
+        "val_pnl": 168.24,
+        "test_n": 78,
+        "test_wr": 43.6,
+        "test_pnl": -15.09,
+        "rec_n": 21,
+        "rec_wr": 33.3,
+        "rec_pnl": -205.37
+      },
+      {
+        "score": 1184.6,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.6,
+        "z_exit": 0.0,
+        "z_sl": 1.0,
+        "drift_thr": 2.0,
+        "w_trend": 720,
+        "val_n": 26,
+        "val_wr": 42.3,
+        "val_pnl": 232.32,
+        "test_n": 35,
+        "test_wr": 31.4,
+        "test_pnl": 37.19,
+        "rec_n": 11,
+        "rec_wr": 27.3,
+        "rec_pnl": -94.4
+      },
+      {
+        "score": 1152.16,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.6,
+        "z_exit": 0.0,
+        "z_sl": 2.0,
+        "drift_thr": 2.0,
+        "w_trend": 4320,
+        "val_n": 29,
+        "val_wr": 41.4,
+        "val_pnl": 213.95,
+        "test_n": 31,
+        "test_wr": 32.3,
+        "test_pnl": -35.93,
+        "rec_n": 11,
+        "rec_wr": 27.3,
+        "rec_pnl": -94.4
+      },
+      {
+        "score": 1152.16,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.6,
+        "z_exit": 0.0,
+        "z_sl": 1.0,
+        "drift_thr": 2.0,
+        "w_trend": 4320,
+        "val_n": 29,
+        "val_wr": 41.4,
+        "val_pnl": 213.95,
+        "test_n": 31,
+        "test_wr": 32.3,
+        "test_pnl": -35.93,
+        "rec_n": 11,
+        "rec_wr": 27.3,
+        "rec_pnl": -94.4
+      },
+      {
+        "score": 1099.31,
+        "w_equil": 720,
+        "w_laplace": 336,
+        "z_entry": 1.6,
+        "z_exit": 0.0,
+        "z_sl": 2.0,
+        "drift_thr": 1.5,
+        "w_trend": 4320,
+        "val_n": 28,
+        "val_wr": 39.3,
+        "val_pnl": 207.75,
+        "test_n": 31,
+        "test_wr": 32.3,
+        "test_pnl": -12.33,
+        "rec_n": 11,
+        "rec_wr": 27.3,
+        "rec_pnl": -94.4
+      }
+    ]
+  }
+}

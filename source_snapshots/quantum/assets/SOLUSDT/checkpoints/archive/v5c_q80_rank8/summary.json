@@ -1,0 +1,24 @@
+{
+  "version": "v5c_q80_rank8",
+  "best_val_metric": 55.38735812669314,
+  "best_strategy": "v5c_q80_rank8",
+  "best_thr": 0.42,
+  "best_test_pnl": 0.10248380507084676,
+  "best_test_trades": 4,
+  "best_test_wr": 25.0,
+  "best_recent_pnl": 0.0,
+  "best_recent_trades": 0,
+  "best_recent_wr": 0.0,
+  "config": {
+    "quality_min": 0.8,
+    "edge_min_score": 0.3,
+    "zone_pre": 1,
+    "zone_post": 1,
+    "zone_decay": 1.5,
+    "edge_loss_w": 1.0,
+    "rank_loss_w": 0.4,
+    "dir_loss_w": 0.15,
+    "rank_pairs": 128,
+    "seq_len": 48
+  }
+}

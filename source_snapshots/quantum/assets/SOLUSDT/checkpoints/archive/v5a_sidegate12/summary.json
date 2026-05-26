@@ -1,0 +1,17 @@
+{
+  "version": "v5a_sidegate12",
+  "seq_len": 48,
+  "trade_pre": 4,
+  "trade_post": 2,
+  "best_val_f1": 0.4587898523465109,
+  "best_wr_strategy": "v5a_sidegate12",
+  "best_wr_thr": 0.865,
+  "best_wr_test": 14.285714285714285,
+  "best_wr_pnl": -2.4161385311241474,
+  "best_pnl_strategy": "Ens v5a_sidegate12(0.10)+v3m",
+  "best_pnl_thr": 0.625,
+  "best_pnl_test": 0.0,
+  "best_pnl_wr": 0.0,
+  "expert_test_pnl": 396.8024304047683,
+  "expert_test_wr": 86.19246861924687
+}

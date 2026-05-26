@@ -1,0 +1,11 @@
+{
+  "version": "3p",
+  "best_wr_strategy": "Ens v3p(0.7)+v3m",
+  "best_wr_test": 77.14285714285715,
+  "best_wr_pnl": 14.960833105451115,
+  "best_pnl_strategy": "Ens v3p(0.3)+v3m",
+  "best_pnl_test": 23.415394648220456,
+  "best_pnl_wr": 73.58490566037736,
+  "best_ckpt_epoch": 70,
+  "expert_test_pnl": 2683.356328087948
+}

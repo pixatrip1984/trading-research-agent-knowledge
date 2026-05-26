@@ -1,0 +1,69 @@
+{
+  "generated_at_utc": "2026-05-22T06:17:19.648524+00:00",
+  "decision": "keep gate; current top funding blockage is not quiet-zone exception material",
+  "hypothesis": "If an alt funding candidate is extreme and trend-aligned while BTC is in the ESO quiet zone, then a paper-only quiet-zone exception may recover operator frequency without paying the full no-gate drawdown cost.",
+  "gate_shadow_rule": {
+    "side": "Buy",
+    "symbol_scope": "funding alts only",
+    "symbol_filter": "ALL_TOP_FR",
+    "funding_ratio_min": 2.0,
+    "ema_gap_min_pct": 0.0,
+    "live_change": false
+  },
+  "live_log_summary": {
+    "files_read": [
+      "/mnt/c/Users/DELL/Desktop/PYTHON/bybit-limit-order/data/logs/funding_live_20260521_230747.log"
+    ],
+    "gate_counts": {
+      "BLOCK (quiet zone)": 1
+    },
+    "btc_ham_rejection_reasons": {
+      "z_low": 1
+    },
+    "signal_cycles": 0,
+    "top_fr_items": 9,
+    "symbol_counts": {
+      "VVVUSDT": 3,
+      "STGUSDT": 3,
+      "NILUSDT": 3
+    },
+    "reason_counts": {
+      "fr_neutral": 9
+    },
+    "prelim_buy_ok": 0,
+    "quiet_zone_blocks": 0,
+    "shadow_exception_candidates": 0
+  },
+  "historical_replay_reference": {
+    "source": "/mnt/c/Users/DELL/Desktop/PYTHON/bybit-limit-order/data/replay/param_sweep_eso_v2_rows.csv",
+    "baseline": {
+      "label": "baseline_cd2",
+      "windows": 7,
+      "positive_windows": 4,
+      "total_pnl": 370.144,
+      "total_trades": 366,
+      "avg_trades_per_day": 1.091,
+      "max_dd_pct": 78.82
+    },
+    "vol_p30_gate": {
+      "label": "vol_p30_ref",
+      "windows": 7,
+      "positive_windows": 5,
+      "total_pnl": 412.94,
+      "total_trades": 271,
+      "avg_trades_per_day": 0.726,
+      "max_dd_pct": 76.68
+    },
+    "note": "Replay rows are historical validation evidence for the gate mechanism; current live decision still requires paper/shadow validation."
+  },
+  "current_shadow_candidates": [],
+  "handoff": {
+    "operator": "Gutierrez",
+    "next_stage": "paper/shadow only",
+    "stop_rule": [
+      "Stop if shadow exceptions produce fewer than 5 closed candidates in 14 days.",
+      "Stop if net after fee/slippage is negative over the first 5 closed shadow candidates.",
+      "Stop if exception candidates cluster only in API-rate-limited or stale-data windows."
+    ]
+  }
+}

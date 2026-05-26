@@ -1,0 +1,30 @@
+{
+  "version": "v5d_blind8",
+  "best_val_metric": 42.173591362042785,
+  "best_strategy": "Ens v5d_blind8(0.20)+v3m",
+  "best_thr": 0.34,
+  "best_test_pnl": -0.6358463732719315,
+  "best_test_trades": 3,
+  "best_test_wr": 33.33333333333333,
+  "best_recent_pnl": 0.0,
+  "best_recent_trades": 0,
+  "best_recent_wr": 0.0,
+  "config": {
+    "quality_min": 0.8,
+    "edge_min_score": 0.3,
+    "zone_pre": 1,
+    "zone_post": 1,
+    "zone_decay": 1.5,
+    "edge_loss_w": 1.0,
+    "rank_loss_w": 0.4,
+    "dir_loss_w": 0.15,
+    "rank_pairs": 128,
+    "seq_len": 48,
+    "recency_lambda": 0.0,
+    "select_on": "ensemble",
+    "append_v3m_features": 1,
+    "blindspot_weak_boost": 0.75,
+    "blindspot_wrong_boost": 1.25,
+    "v3m_weak_thr": 0.15
+  }
+}

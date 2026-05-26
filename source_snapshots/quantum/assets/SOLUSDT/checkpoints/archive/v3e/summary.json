@@ -1,0 +1,17 @@
+{
+  "version": "3e",
+  "n_features": 17,
+  "il_acc": 0.5385224113791774,
+  "il_f1": 0.4654697432250882,
+  "rl_acc": 0.4501755169125256,
+  "rl_f1": 0.20695219838904513,
+  "expert_pnl": 2683.356328087948,
+  "expert_trades": 3828,
+  "best_il_thr": 0.55,
+  "best_il_pnl": 0.5102709409077306,
+  "best_rl_thr": 0.0,
+  "best_rl_pnl": 0.0,
+  "il_pct_expert": 0.01901614539845065,
+  "rl_pct_expert": 0.0,
+  "rl_improvement": -0.5102709409077306
+}

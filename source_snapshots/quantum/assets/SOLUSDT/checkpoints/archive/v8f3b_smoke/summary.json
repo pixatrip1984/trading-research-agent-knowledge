@@ -1,0 +1,25 @@
+{
+  "version": "v8f3b_smoke",
+  "buy_thr": 0.75,
+  "sell_thr": 0.75,
+  "test": {
+    "pnl": -0.620224678109139,
+    "n_trades": 403,
+    "win_rate": 39.70223325062035,
+    "profit_factor": 0.9968349622583135
+  },
+  "recent": {
+    "pnl": -5.244508410023116,
+    "n_trades": 18,
+    "win_rate": 27.77777777777778,
+    "profit_factor": 0.1464469857630855
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  }
+}

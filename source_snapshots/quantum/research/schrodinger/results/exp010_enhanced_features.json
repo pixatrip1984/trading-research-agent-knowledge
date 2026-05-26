@@ -1,0 +1,112 @@
+{
+  "folds": [
+    {
+      "fold": "A",
+      "n_train": 61,
+      "n_test": 24,
+      "auc_v5b": 0.5385,
+      "auc_v6": 0.5734,
+      "delta_auc": 0.035,
+      "pnl_v5b": 26.92,
+      "pnl_v6": 60.6,
+      "delta_pnl": 33.68
+    },
+    {
+      "fold": "B",
+      "n_train": 85,
+      "n_test": 28,
+      "auc_v5b": 0.7135,
+      "auc_v6": 0.6771,
+      "delta_auc": -0.0365,
+      "pnl_v5b": 83.95,
+      "pnl_v6": 71.73,
+      "delta_pnl": -12.23
+    },
+    {
+      "fold": "C",
+      "n_train": 113,
+      "n_test": 38,
+      "auc_v5b": 0.6955,
+      "auc_v6": 0.6474,
+      "delta_auc": -0.0481,
+      "pnl_v5b": 456.63,
+      "pnl_v6": 423.53,
+      "delta_pnl": -33.09
+    },
+    {
+      "fold": "D",
+      "n_train": 151,
+      "n_test": 9,
+      "auc_v5b": 0.7778,
+      "auc_v6": 0.9444,
+      "delta_auc": 0.1667,
+      "pnl_v5b": -75.21,
+      "pnl_v6": -71.56,
+      "delta_pnl": 3.66
+    }
+  ],
+  "features_v5b": [
+    "lz_price",
+    "eq_velocity",
+    "quantum_drift",
+    "vol_ratio",
+    "V_qho",
+    "b_price",
+    "k_t_rel",
+    "qdrift_48",
+    "qdrift_168",
+    "qdrift_336",
+    "mom_24",
+    "mom_168",
+    "lz_min_24",
+    "lz_min_168",
+    "direction"
+  ],
+  "features_new": [
+    "lz_min_720",
+    "lz_max_720",
+    "drawdown_720",
+    "vol_trend_24",
+    "lz_mean_168",
+    "equil_accel"
+  ],
+  "features_v6": [
+    "lz_price",
+    "eq_velocity",
+    "quantum_drift",
+    "vol_ratio",
+    "V_qho",
+    "b_price",
+    "k_t_rel",
+    "qdrift_48",
+    "qdrift_168",
+    "qdrift_336",
+    "mom_24",
+    "mom_168",
+    "lz_min_24",
+    "lz_min_168",
+    "lz_min_720",
+    "lz_max_720",
+    "drawdown_720",
+    "vol_trend_24",
+    "lz_mean_168",
+    "equil_accel",
+    "direction"
+  ],
+  "sizing": {
+    "prob_ref": 0.55,
+    "min_mult": 0.25,
+    "max_mult": 2.0
+  },
+  "global": {
+    "mean_auc_v5b": 0.6813,
+    "mean_auc_v6": 0.7106,
+    "delta_mean_auc": 0.0293,
+    "total_v5b": 492.29,
+    "total_v6": 484.31,
+    "delta_total": -7.98,
+    "auc_improved_folds": 2,
+    "pnl_improved_folds": 2,
+    "decision": "FALLIDO \u274c \u2014 features adicionales no mejoran AUC ni WF de forma robusta. El feature set v5b ya es casi completo con la informaci\u00f3n disponible."
+  }
+}

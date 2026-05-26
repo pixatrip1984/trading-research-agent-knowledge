@@ -1,0 +1,269 @@
+{
+  "experiment": "EXP-008",
+  "w_trend_tested": [
+    360,
+    720,
+    1080,
+    1440,
+    2160,
+    4320
+  ],
+  "baseline_wt": 720,
+  "baseline_total": 321.61,
+  "results": {
+    "360": {
+      "total": 246.61999999999998,
+      "n_pos": 3,
+      "folds": {
+        "A": {
+          "n": 27,
+          "pnl": 24.54,
+          "wr": 0.444,
+          "n_long": 25,
+          "n_short": 2,
+          "pnl_long": -11.94,
+          "pnl_short": 36.49
+        },
+        "B": {
+          "n": 31,
+          "pnl": 9.78,
+          "wr": 0.548,
+          "n_long": 22,
+          "n_short": 9,
+          "pnl_long": 19.02,
+          "pnl_short": -9.24
+        },
+        "C": {
+          "n": 38,
+          "pnl": 275.21,
+          "wr": 0.684,
+          "n_long": 31,
+          "n_short": 7,
+          "pnl_long": 177.69,
+          "pnl_short": 97.52
+        },
+        "D": {
+          "n": 8,
+          "pnl": -62.91,
+          "wr": 0.25,
+          "n_long": 7,
+          "n_short": 1,
+          "pnl_long": -52.44,
+          "pnl_short": -10.47
+        }
+      }
+    },
+    "720": {
+      "total": 321.61,
+      "n_pos": 3,
+      "folds": {
+        "A": {
+          "n": 24,
+          "pnl": 23.28,
+          "wr": 0.542,
+          "n_long": 22,
+          "n_short": 2,
+          "pnl_long": -13.77,
+          "pnl_short": 37.06
+        },
+        "B": {
+          "n": 28,
+          "pnl": 30.29,
+          "wr": 0.571,
+          "n_long": 17,
+          "n_short": 11,
+          "pnl_long": 17.63,
+          "pnl_short": 12.66
+        },
+        "C": {
+          "n": 38,
+          "pnl": 343.47,
+          "wr": 0.684,
+          "n_long": 27,
+          "n_short": 11,
+          "pnl_long": 236.59,
+          "pnl_short": 106.88
+        },
+        "D": {
+          "n": 9,
+          "pnl": -75.43,
+          "wr": 0.333,
+          "n_long": 6,
+          "n_short": 3,
+          "pnl_long": -68.14,
+          "pnl_short": -7.29
+        }
+      }
+    },
+    "1080": {
+      "total": 157.21999999999997,
+      "n_pos": 2,
+      "folds": {
+        "A": {
+          "n": 24,
+          "pnl": 11.87,
+          "wr": 0.542,
+          "n_long": 23,
+          "n_short": 1,
+          "pnl_long": -8.15,
+          "pnl_short": 20.02
+        },
+        "B": {
+          "n": 29,
+          "pnl": -39.84,
+          "wr": 0.552,
+          "n_long": 21,
+          "n_short": 8,
+          "pnl_long": -32.77,
+          "pnl_short": -7.06
+        },
+        "C": {
+          "n": 38,
+          "pnl": 254.89,
+          "wr": 0.658,
+          "n_long": 27,
+          "n_short": 11,
+          "pnl_long": 130.42,
+          "pnl_short": 124.47
+        },
+        "D": {
+          "n": 9,
+          "pnl": -69.7,
+          "wr": 0.444,
+          "n_long": 6,
+          "n_short": 3,
+          "pnl_long": -62.41,
+          "pnl_short": -7.29
+        }
+      }
+    },
+    "1440": {
+      "total": 164.83,
+      "n_pos": 2,
+      "folds": {
+        "A": {
+          "n": 26,
+          "pnl": -7.27,
+          "wr": 0.5,
+          "n_long": 24,
+          "n_short": 2,
+          "pnl_long": -9.88,
+          "pnl_short": 2.61
+        },
+        "B": {
+          "n": 30,
+          "pnl": 20.01,
+          "wr": 0.6,
+          "n_long": 21,
+          "n_short": 9,
+          "pnl_long": 8.33,
+          "pnl_short": 11.68
+        },
+        "C": {
+          "n": 36,
+          "pnl": 221.53,
+          "wr": 0.694,
+          "n_long": 25,
+          "n_short": 11,
+          "pnl_long": 102.36,
+          "pnl_short": 119.16
+        },
+        "D": {
+          "n": 6,
+          "pnl": -69.44,
+          "wr": 0.167,
+          "n_long": 3,
+          "n_short": 3,
+          "pnl_long": -62.15,
+          "pnl_short": -7.29
+        }
+      }
+    },
+    "2160": {
+      "total": 115.87,
+      "n_pos": 2,
+      "folds": {
+        "A": {
+          "n": 25,
+          "pnl": -5.13,
+          "wr": 0.52,
+          "n_long": 24,
+          "n_short": 1,
+          "pnl_long": -9.88,
+          "pnl_short": 4.75
+        },
+        "B": {
+          "n": 27,
+          "pnl": -20.28,
+          "wr": 0.556,
+          "n_long": 21,
+          "n_short": 6,
+          "pnl_long": -22.99,
+          "pnl_short": 2.71
+        },
+        "C": {
+          "n": 34,
+          "pnl": 128.18,
+          "wr": 0.588,
+          "n_long": 28,
+          "n_short": 6,
+          "pnl_long": 92.5,
+          "pnl_short": 35.68
+        },
+        "D": {
+          "n": 6,
+          "pnl": 13.1,
+          "wr": 0.5,
+          "n_long": 3,
+          "n_short": 3,
+          "pnl_long": 20.39,
+          "pnl_short": -7.29
+        }
+      }
+    },
+    "4320": {
+      "total": 187.24,
+      "n_pos": 2,
+      "folds": {
+        "A": {
+          "n": 26,
+          "pnl": -20.7,
+          "wr": 0.5,
+          "n_long": 24,
+          "n_short": 2,
+          "pnl_long": -9.88,
+          "pnl_short": -10.82
+        },
+        "B": {
+          "n": 26,
+          "pnl": 17.53,
+          "wr": 0.577,
+          "n_long": 21,
+          "n_short": 5,
+          "pnl_long": 8.33,
+          "pnl_short": 9.2
+        },
+        "C": {
+          "n": 44,
+          "pnl": 232.72,
+          "wr": 0.614,
+          "n_long": 33,
+          "n_short": 11,
+          "pnl_long": 154.24,
+          "pnl_short": 78.48
+        },
+        "D": {
+          "n": 4,
+          "pnl": -42.31,
+          "wr": 0.25,
+          "n_long": 1,
+          "n_short": 3,
+          "pnl_long": -35.02,
+          "pnl_short": -7.29
+        }
+      }
+    }
+  },
+  "best_candidate": null,
+  "decision": "RESIDUAL \u2014 w_trend m\u00e1s largo no mejora consistentemente el WF total."
+}

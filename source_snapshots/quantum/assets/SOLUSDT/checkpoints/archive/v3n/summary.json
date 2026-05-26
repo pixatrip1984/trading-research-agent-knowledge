@@ -1,0 +1,11 @@
+{
+  "version": "3n",
+  "best_wr_strategy": "Distil(v3n)",
+  "best_wr_test": 100.0,
+  "best_wr_pnl": 4.9440298589991585,
+  "best_pnl_strategy": "Ens v3n(0.3)+v3m",
+  "best_pnl_test": 14.107784924063708,
+  "best_pnl_wr": 70.45454545454545,
+  "best_ckpt_epoch": 20,
+  "expert_test_pnl": 2683.356328087948
+}

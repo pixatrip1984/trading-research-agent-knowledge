@@ -1,0 +1,30 @@
+{
+  "version": "v5d_enssel8",
+  "best_val_metric": -66.52675315236213,
+  "best_strategy": "v5d_enssel8",
+  "best_thr": 0.44,
+  "best_test_pnl": -0.3123372626550349,
+  "best_test_trades": 5,
+  "best_test_wr": 60.0,
+  "best_recent_pnl": 0.0,
+  "best_recent_trades": 0,
+  "best_recent_wr": 0.0,
+  "config": {
+    "quality_min": 0.8,
+    "edge_min_score": 0.3,
+    "zone_pre": 1,
+    "zone_post": 1,
+    "zone_decay": 1.5,
+    "edge_loss_w": 1.0,
+    "rank_loss_w": 0.4,
+    "dir_loss_w": 0.15,
+    "rank_pairs": 128,
+    "seq_len": 48,
+    "recency_lambda": 0.0,
+    "select_on": "ensemble",
+    "append_v3m_features": 0,
+    "blindspot_weak_boost": 0.0,
+    "blindspot_wrong_boost": 0.0,
+    "v3m_weak_thr": 0.15
+  }
+}

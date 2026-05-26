@@ -1,0 +1,18 @@
+{
+  "version": "3d",
+  "expert_x_threshold": 0.015,
+  "n_features": 25,
+  "il_acc": 0.6718341010084613,
+  "il_f1": 0.46120467469035803,
+  "rl_acc": 0.16455978735060772,
+  "rl_f1": 0.16999790395241224,
+  "expert_pnl": 1538.442190037381,
+  "expert_trades": 1748,
+  "best_il_thr": 0.6,
+  "best_il_pnl": 0.0,
+  "best_rl_thr": 0.7,
+  "best_rl_pnl": -51.64111125214987,
+  "il_pct_expert": 0.0,
+  "rl_pct_expert": -3.356714447027424,
+  "rl_improvement": -51.64111125214987
+}

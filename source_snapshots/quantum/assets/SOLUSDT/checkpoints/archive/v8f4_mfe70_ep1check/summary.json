@@ -1,0 +1,25 @@
+{
+  "version": "v8f4_mfe70_ep1check",
+  "buy_thr": 0.35,
+  "sell_thr": 0.8,
+  "test": {
+    "pnl": -130.0892203825319,
+    "n_trades": 251,
+    "win_rate": 29.08366533864542,
+    "profit_factor": 0.516751596548387
+  },
+  "recent": {
+    "pnl": 2.9931307457405296,
+    "n_trades": 25,
+    "win_rate": 32.0,
+    "profit_factor": 1.1583086444690285
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  }
+}

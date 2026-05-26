@@ -1,0 +1,142 @@
+{
+  "baseline": {
+    "total": 492.29,
+    "mean_auc": 0.6813,
+    "fold_pnl": [
+      26.92,
+      83.95,
+      456.63,
+      -75.21
+    ],
+    "fold_auc": [
+      0.5385,
+      0.7135,
+      0.6955,
+      0.7778
+    ]
+  },
+  "ablations": [
+    {
+      "feature": "lz_min_720",
+      "total": 456.59,
+      "delta": -35.7,
+      "mean_auc": 0.6282,
+      "delta_auc": -0.0532,
+      "fold_pnl": [
+        -10.91,
+        74.82,
+        464.85,
+        -72.17
+      ],
+      "fold_auc": [
+        0.4126,
+        0.6823,
+        0.6955,
+        0.7222
+      ],
+      "n_folds_improved": 2
+    },
+    {
+      "feature": "lz_max_720",
+      "total": 465.98,
+      "delta": -26.31,
+      "mean_auc": 0.6666,
+      "delta_auc": -0.0147,
+      "fold_pnl": [
+        31.63,
+        69.64,
+        443.69,
+        -78.98
+      ],
+      "fold_auc": [
+        0.5594,
+        0.6562,
+        0.6731,
+        0.7778
+      ],
+      "n_folds_improved": 1
+    },
+    {
+      "feature": "drawdown_720",
+      "total": 434.37,
+      "delta": -57.92,
+      "mean_auc": 0.6348,
+      "delta_auc": -0.0465,
+      "fold_pnl": [
+        19.13,
+        70.76,
+        436.87,
+        -92.4
+      ],
+      "fold_auc": [
+        0.5175,
+        0.6562,
+        0.6987,
+        0.6667
+      ],
+      "n_folds_improved": 0
+    },
+    {
+      "feature": "vol_trend_24",
+      "total": 456.02,
+      "delta": -36.27,
+      "mean_auc": 0.6734,
+      "delta_auc": -0.0079,
+      "fold_pnl": [
+        28.81,
+        57.56,
+        436.95,
+        -67.29
+      ],
+      "fold_auc": [
+        0.5175,
+        0.6302,
+        0.6571,
+        0.8889
+      ],
+      "n_folds_improved": 2
+    },
+    {
+      "feature": "lz_mean_168",
+      "total": 497.77,
+      "delta": 5.48,
+      "mean_auc": 0.6883,
+      "delta_auc": 0.007,
+      "fold_pnl": [
+        48.91,
+        76.38,
+        439.7,
+        -67.22
+      ],
+      "fold_auc": [
+        0.5874,
+        0.6979,
+        0.6346,
+        0.8333
+      ],
+      "n_folds_improved": 2
+    },
+    {
+      "feature": "equil_accel",
+      "total": 432.91,
+      "delta": -59.37,
+      "mean_auc": 0.6371,
+      "delta_auc": -0.0442,
+      "fold_pnl": [
+        13.62,
+        87.73,
+        409.92,
+        -78.35
+      ],
+      "fold_auc": [
+        0.5175,
+        0.7031,
+        0.6058,
+        0.7222
+      ],
+      "n_folds_improved": 1
+    }
+  ],
+  "combos": [],
+  "decision": "MARGINAL \u2014 lz_mean_168 mejora en +5.48 pero solo 2/4 folds. No suficiente para v6."
+}

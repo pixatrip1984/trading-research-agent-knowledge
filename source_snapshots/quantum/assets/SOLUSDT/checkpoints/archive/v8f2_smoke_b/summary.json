@@ -1,0 +1,29 @@
+{
+  "version": "v8f2_smoke_b",
+  "dir_thr": 0.4,
+  "mag_thr": 0.5,
+  "test": {
+    "pnl": 4.702782621550398,
+    "n_trades": 229,
+    "win_rate": 41.04803493449782,
+    "profit_factor": 1.0650828826925614
+  },
+  "recent": {
+    "pnl": -1.6764690680670356,
+    "n_trades": 16,
+    "win_rate": 37.5,
+    "profit_factor": 0.6692969835264134
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  },
+  "arch": {
+    "seq_len": 48,
+    "gru_hidden": 32
+  }
+}

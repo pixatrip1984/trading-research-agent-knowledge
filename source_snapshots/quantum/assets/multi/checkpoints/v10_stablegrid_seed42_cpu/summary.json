@@ -1,0 +1,20 @@
+{
+  "version": "v10_stablegrid_seed42_cpu",
+  "buy_thr": 0.8,
+  "sell_thr": 0.85,
+  "arch": "v10",
+  "sim_mode": "position",
+  "hold_bars": 12,
+  "test": {
+    "pnl": -293.2183,
+    "n_trades": 230,
+    "win_rate": 53.48,
+    "profit_factor": 0.7727
+  },
+  "recent": {
+    "pnl": 102.0016,
+    "n_trades": 77,
+    "win_rate": 48.05,
+    "profit_factor": 1.4561
+  }
+}

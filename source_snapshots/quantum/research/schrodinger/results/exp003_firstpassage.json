@@ -1,0 +1,228 @@
+{
+  "config": {
+    "w_equil": 168,
+    "w_laplace": 48,
+    "z_entry": 1.6,
+    "z_exit": 0.3,
+    "z_sl": 1.5,
+    "vol_cap": 2.5,
+    "tunnel_bars": 6,
+    "tunnel_thr": 2.5,
+    "drift_thr": 1.5,
+    "w_trend": 720,
+    "eq_vel_thr": 0.2,
+    "eq_vel_win": 24
+  },
+  "max_horizon": 168,
+  "dataset_stats": {
+    "n_total": 119,
+    "n_label1": 101,
+    "n_label0": 18,
+    "n_censored": 1,
+    "pct_recovery": 0.8487
+  },
+  "folds": [
+    {
+      "fold": "A",
+      "train_period": "2021-01-01\u21922022-12-31",
+      "test_period": "2023-01-01\u21922023-12-31",
+      "n_train": 47,
+      "n_test": 22,
+      "label1_rate_train": 0.8085,
+      "label1_rate_test": 0.7273,
+      "auc_lr": 0.5938,
+      "auc_gb": 0.8438,
+      "baseline": {
+        "n": 22,
+        "pnl": 136.6199,
+        "wr": 0.7273,
+        "ev": 6.21
+      },
+      "top_decile_lr": {
+        "n": 3,
+        "pnl": -17.3994,
+        "wr": 0.3333,
+        "ev": -5.7998
+      },
+      "top_decile_gb": {
+        "n": 3,
+        "pnl": 39.8119,
+        "wr": 1.0,
+        "ev": 13.2706
+      },
+      "top_quartile_gb": {
+        "n": 6,
+        "pnl": 68.6732,
+        "wr": 0.8333,
+        "ev": 11.4455
+      },
+      "feature_importance_gb": {
+        "mom_24": 0.2333,
+        "k_t_rel": 0.1792,
+        "quantum_drift": 0.1042,
+        "qdrift_336": 0.0812,
+        "lz_min_168": 0.075
+      }
+    },
+    {
+      "fold": "B",
+      "train_period": "2021-01-01\u21922023-12-31",
+      "test_period": "2024-01-01\u21922024-12-31",
+      "n_train": 69,
+      "n_test": 17,
+      "label1_rate_train": 0.7826,
+      "label1_rate_test": 0.9412,
+      "auc_lr": 0.25,
+      "auc_gb": 0.4375,
+      "baseline": {
+        "n": 17,
+        "pnl": 209.0967,
+        "wr": 0.9412,
+        "ev": 12.2998
+      },
+      "top_decile_lr": {
+        "n": 2,
+        "pnl": 54.9179,
+        "wr": 1.0,
+        "ev": 27.4589
+      },
+      "top_decile_gb": {
+        "n": 2,
+        "pnl": 36.0706,
+        "wr": 1.0,
+        "ev": 18.0353
+      },
+      "top_quartile_gb": {
+        "n": 5,
+        "pnl": 95.3031,
+        "wr": 1.0,
+        "ev": 19.0606
+      },
+      "feature_importance_gb": {
+        "quantum_drift": 0.075,
+        "mom_168": 0.0125,
+        "lz_price": 0.0,
+        "eq_velocity": 0.0,
+        "vol_ratio": 0.0
+      }
+    },
+    {
+      "fold": "C",
+      "train_period": "2021-01-01\u21922024-12-31",
+      "test_period": "2025-01-01\u21922025-12-31",
+      "n_train": 86,
+      "n_test": 27,
+      "label1_rate_train": 0.814,
+      "label1_rate_test": 0.963,
+      "auc_lr": 0.5769,
+      "auc_gb": 0.2692,
+      "baseline": {
+        "n": 27,
+        "pnl": 320.0147,
+        "wr": 0.963,
+        "ev": 11.8524
+      },
+      "top_decile_lr": {
+        "n": 3,
+        "pnl": 73.4331,
+        "wr": 1.0,
+        "ev": 24.4777
+      },
+      "top_decile_gb": {
+        "n": 3,
+        "pnl": 48.1349,
+        "wr": 1.0,
+        "ev": 16.045
+      },
+      "top_quartile_gb": {
+        "n": 7,
+        "pnl": 104.8526,
+        "wr": 1.0,
+        "ev": 14.9789
+      },
+      "feature_importance_gb": {
+        "k_t_rel": 0.1692,
+        "qdrift_336": 0.1154,
+        "qdrift_48": 0.0692,
+        "mom_24": 0.0538,
+        "lz_price": 0.0154
+      }
+    },
+    {
+      "fold": "D",
+      "train_period": "2021-01-01\u21922025-12-31",
+      "test_period": "2026-01-01\u21922026-04-25",
+      "n_train": 113,
+      "n_test": 6,
+      "label1_rate_train": 0.8496,
+      "label1_rate_test": 0.8333,
+      "auc_lr": 0.4,
+      "auc_gb": 0.4,
+      "baseline": {
+        "n": 6,
+        "pnl": 52.4113,
+        "wr": 0.8333,
+        "ev": 8.7352
+      },
+      "top_decile_lr": {
+        "n": 0,
+        "pnl": 0.0,
+        "wr": 0.0,
+        "ev": 0.0
+      },
+      "top_decile_gb": {
+        "n": 0,
+        "pnl": 0.0,
+        "wr": 0.0,
+        "ev": 0.0
+      },
+      "top_quartile_gb": {
+        "n": 2,
+        "pnl": 31.3667,
+        "wr": 1.0,
+        "ev": 15.6834
+      },
+      "feature_importance_gb": {
+        "mom_168": 0.4,
+        "eq_velocity": 0.24,
+        "k_t_rel": 0.08,
+        "lz_price": 0.0,
+        "quantum_drift": 0.0
+      }
+    }
+  ],
+  "global_stats": {
+    "n_folds_evaluated": 4,
+    "mean_auc_lr": 0.4552,
+    "mean_auc_gb": 0.4876,
+    "fold_auc_lr": [
+      0.5938,
+      0.25,
+      0.5769,
+      0.4
+    ],
+    "fold_auc_gb": [
+      0.8438,
+      0.4375,
+      0.2692,
+      0.4
+    ],
+    "fold_decile_ev_gb": [
+      13.2706,
+      18.0353,
+      16.045,
+      0.0
+    ],
+    "fold_quartile_ev_gb": [
+      11.4455,
+      19.0606,
+      14.9789,
+      15.6834
+    ],
+    "n_auc_good": 1,
+    "n_decile_pos": 3,
+    "n_quartile_pos": 4,
+    "promoted": true,
+    "decision": "PROMOVER \u2192 EXP-004 ML pipeline con estas features; G-001/G-002 desbloqueados"
+  }
+}

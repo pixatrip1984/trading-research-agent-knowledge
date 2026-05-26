@@ -1,0 +1,23 @@
+{
+  "version": "v10_forward_quality_fixed55_seed44_probe_cpu",
+  "buy_thr": 0.6,
+  "sell_thr": 0.55,
+  "arch": "v10",
+  "sim_mode": "position",
+  "hold_bars": 12,
+  "select_mode": "fixed_forward_prod",
+  "best_val_metric": -1000000000.0,
+  "status": "warning_neg_val_consensus",
+  "test": {
+    "pnl": 2.2468,
+    "n_trades": 1,
+    "win_rate": 100.0,
+    "profit_factor": 0.0
+  },
+  "recent": {
+    "pnl": 0.0,
+    "n_trades": 0,
+    "win_rate": 0.0,
+    "profit_factor": 0.0
+  }
+}

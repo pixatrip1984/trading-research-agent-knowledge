@@ -1,0 +1,326 @@
+{
+  "wf_defaults": [
+    {
+      "fold": "A",
+      "val_period": "2022-01-01\u21922022-12-31",
+      "test_period": "2023-01-01\u21922023-12-31",
+      "btc_pct": 156.3,
+      "val_score": null,
+      "val_pnl": 96.59,
+      "val_n": 110,
+      "quantum": {
+        "pnl": -167.78,
+        "n": 89,
+        "wr": 56.2
+      },
+      "bollinger": {
+        "pnl": -208.35,
+        "n": 114,
+        "wr": 41.2
+      },
+      "buyhold_pnl": 1563.14,
+      "regime": {
+        "pct_tunnel": 6.5,
+        "pct_bull": 32.3,
+        "pct_bear": 9.6,
+        "pct_equil": 58.1,
+        "lz_mean": 0.132,
+        "lz_std": 1.16,
+        "dr_mean": 0.775,
+        "dr_std": 2.011,
+        "lz_gauss_corr": 0.9328
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 48,
+        "z_entry": 1.6,
+        "z_exit": 0.3,
+        "z_sl": 1.5,
+        "drift_thr": 1.5,
+        "w_trend": 720
+      }
+    },
+    {
+      "fold": "B",
+      "val_period": "2023-01-01\u21922023-12-31",
+      "test_period": "2024-01-01\u21922024-12-31",
+      "btc_pct": 117.7,
+      "val_score": null,
+      "val_pnl": -167.78,
+      "val_n": 89,
+      "quantum": {
+        "pnl": -255.37,
+        "n": 102,
+        "wr": 49.0
+      },
+      "bollinger": {
+        "pnl": -404.64,
+        "n": 113,
+        "wr": 33.6
+      },
+      "buyhold_pnl": 1176.56,
+      "regime": {
+        "pct_tunnel": 4.5,
+        "pct_bull": 27.4,
+        "pct_bear": 4.8,
+        "pct_equil": 67.9,
+        "lz_mean": 0.166,
+        "lz_std": 1.134,
+        "dr_mean": 0.716,
+        "dr_std": 1.528,
+        "lz_gauss_corr": 0.9409
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 48,
+        "z_entry": 1.6,
+        "z_exit": 0.3,
+        "z_sl": 1.5,
+        "drift_thr": 1.5,
+        "w_trend": 720
+      }
+    },
+    {
+      "fold": "C",
+      "val_period": "2024-01-01\u21922024-12-31",
+      "test_period": "2025-01-01\u21922025-12-31",
+      "btc_pct": -6.5,
+      "val_score": null,
+      "val_pnl": -255.37,
+      "val_n": 102,
+      "quantum": {
+        "pnl": 295.37,
+        "n": 125,
+        "wr": 53.6
+      },
+      "bollinger": {
+        "pnl": 129.09,
+        "n": 106,
+        "wr": 50.0
+      },
+      "buyhold_pnl": -65.1,
+      "regime": {
+        "pct_tunnel": 5.5,
+        "pct_bull": 14.7,
+        "pct_bear": 10.0,
+        "pct_equil": 75.3,
+        "lz_mean": 0.018,
+        "lz_std": 1.156,
+        "dr_mean": 0.026,
+        "dr_std": 1.302,
+        "lz_gauss_corr": 0.9407
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 48,
+        "z_entry": 1.6,
+        "z_exit": 0.3,
+        "z_sl": 1.5,
+        "drift_thr": 1.5,
+        "w_trend": 720
+      }
+    },
+    {
+      "fold": "D",
+      "val_period": "2025-01-01\u21922025-12-31",
+      "test_period": "2026-01-01\u21922026-04-25",
+      "btc_pct": -11.8,
+      "val_score": null,
+      "val_pnl": 295.37,
+      "val_n": 125,
+      "quantum": {
+        "pnl": -76.76,
+        "n": 31,
+        "wr": 54.8
+      },
+      "bollinger": {
+        "pnl": -20.67,
+        "n": 27,
+        "wr": 51.9
+      },
+      "buyhold_pnl": -117.9,
+      "regime": {
+        "pct_tunnel": 4.9,
+        "pct_bull": 0.2,
+        "pct_bear": 20.8,
+        "pct_equil": 79.0,
+        "lz_mean": -0.049,
+        "lz_std": 1.157,
+        "dr_mean": -0.518,
+        "dr_std": 1.327,
+        "lz_gauss_corr": 0.9447
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 48,
+        "z_entry": 1.6,
+        "z_exit": 0.3,
+        "z_sl": 1.5,
+        "drift_thr": 1.5,
+        "w_trend": 720
+      }
+    }
+  ],
+  "wf_per_fold": [
+    {
+      "fold": "A",
+      "val_period": "2022-01-01\u21922022-12-31",
+      "test_period": "2023-01-01\u21922023-12-31",
+      "btc_pct": 156.3,
+      "val_score": 7796.4,
+      "val_pnl": 676.03,
+      "val_n": 133,
+      "quantum": {
+        "pnl": -342.33,
+        "n": 131,
+        "wr": 51.9
+      },
+      "bollinger": {
+        "pnl": -573.76,
+        "n": 272,
+        "wr": 29.4
+      },
+      "buyhold_pnl": 1563.14,
+      "regime": {
+        "pct_tunnel": 6.5,
+        "pct_bull": 39.4,
+        "pct_bear": 5.7,
+        "pct_equil": 54.9,
+        "lz_mean": 0.132,
+        "lz_std": 1.16,
+        "dr_mean": 0.929,
+        "dr_std": 1.635,
+        "lz_gauss_corr": 0.9328
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 48,
+        "z_entry": 1.2,
+        "z_exit": 0.0,
+        "z_sl": 1.0,
+        "drift_thr": 1.0,
+        "w_trend": 2160
+      }
+    },
+    {
+      "fold": "B",
+      "val_period": "2023-01-01\u21922023-12-31",
+      "test_period": "2024-01-01\u21922024-12-31",
+      "btc_pct": 117.7,
+      "val_score": 1077.8,
+      "val_pnl": 119.75,
+      "val_n": 81,
+      "quantum": {
+        "pnl": -473.14,
+        "n": 77,
+        "wr": 41.6
+      },
+      "bollinger": {
+        "pnl": -542.6,
+        "n": 84,
+        "wr": 46.4
+      },
+      "buyhold_pnl": 1176.56,
+      "regime": {
+        "pct_tunnel": 7.4,
+        "pct_bull": 17.9,
+        "pct_bear": 0.0,
+        "pct_equil": 82.1,
+        "lz_mean": 0.207,
+        "lz_std": 1.218,
+        "dr_mean": 0.631,
+        "dr_std": 1.213,
+        "lz_gauss_corr": 0.9642
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 168,
+        "z_entry": 1.6,
+        "z_exit": 0.0,
+        "z_sl": 2.0,
+        "drift_thr": 2.0,
+        "w_trend": 2160
+      }
+    },
+    {
+      "fold": "C",
+      "val_period": "2024-01-01\u21922024-12-31",
+      "test_period": "2025-01-01\u21922025-12-31",
+      "btc_pct": -6.5,
+      "val_score": 2025.9,
+      "val_pnl": 229.39,
+      "val_n": 78,
+      "quantum": {
+        "pnl": 188.52,
+        "n": 76,
+        "wr": 47.4
+      },
+      "bollinger": {
+        "pnl": 176.27,
+        "n": 90,
+        "wr": 55.6
+      },
+      "buyhold_pnl": -65.1,
+      "regime": {
+        "pct_tunnel": 10.4,
+        "pct_bull": 23.9,
+        "pct_bear": 3.2,
+        "pct_equil": 72.9,
+        "lz_mean": 0.008,
+        "lz_std": 1.268,
+        "dr_mean": 0.411,
+        "dr_std": 0.932,
+        "lz_gauss_corr": 0.943
+      },
+      "config": {
+        "w_equil": 72,
+        "w_laplace": 168,
+        "z_entry": 2.0,
+        "z_exit": 0.0,
+        "z_sl": 2.0,
+        "drift_thr": 1.0,
+        "w_trend": 4320
+      }
+    },
+    {
+      "fold": "D",
+      "val_period": "2025-01-01\u21922025-12-31",
+      "test_period": "2026-01-01\u21922026-04-25",
+      "btc_pct": -11.8,
+      "val_score": 8432.6,
+      "val_pnl": 608.57,
+      "val_n": 192,
+      "quantum": {
+        "pnl": -42.13,
+        "n": 50,
+        "wr": 58.0
+      },
+      "bollinger": {
+        "pnl": -172.12,
+        "n": 104,
+        "wr": 41.3
+      },
+      "buyhold_pnl": -117.9,
+      "regime": {
+        "pct_tunnel": 4.9,
+        "pct_bull": 0.0,
+        "pct_bear": 0.0,
+        "pct_equil": 100.0,
+        "lz_mean": -0.049,
+        "lz_std": 1.157,
+        "dr_mean": 0.0,
+        "dr_std": 0.0,
+        "lz_gauss_corr": 0.9447
+      },
+      "config": {
+        "w_equil": 168,
+        "w_laplace": 48,
+        "z_entry": 1.2,
+        "z_exit": 0.0,
+        "z_sl": 1.0,
+        "drift_thr": 1.5,
+        "w_trend": 4320
+      }
+    }
+  ]
+}

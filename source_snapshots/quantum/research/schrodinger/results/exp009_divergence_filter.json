@@ -1,0 +1,15 @@
+{
+  "experiment": "EXP-009",
+  "baseline": {
+    "pnls": [
+      23.28282322790615,
+      30.290987962677292,
+      343.47176747096563,
+      -75.43350507472069
+    ],
+    "total": 321.6120735868284
+  },
+  "best_symmetric": null,
+  "best_cross": null,
+  "decision": "FALLIDO \u2014 filtro divergencia drift/momentum no es separable."
+}

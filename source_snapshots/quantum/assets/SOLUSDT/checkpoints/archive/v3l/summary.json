@@ -1,0 +1,11 @@
+{
+  "version": "3l",
+  "best_ckpt_epoch": 80,
+  "val_threshold": 0.59,
+  "threshold_criterion": "pf_val",
+  "test_pnl_clean": 16.85191941177999,
+  "test_wr_clean": 48.529411764705884,
+  "test_pf_clean": 1.994098056226294,
+  "test_n_trades": 68,
+  "expert_test_pnl": 2683.356328087948
+}

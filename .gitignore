@@ -1,0 +1,36 @@
+# Heavy or reproducible artifacts
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.csv
+*.parquet
+*.zip
+*.db
+*.sqlite
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Generated/runtime state
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.cache*/
+data/
+datasets/
+models/
+logs/
+runtime/
+
+# Local env
+.venv/
+venv/
+.env
+.env.*

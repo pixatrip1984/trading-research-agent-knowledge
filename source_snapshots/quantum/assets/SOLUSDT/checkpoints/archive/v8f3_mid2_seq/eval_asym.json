@@ -1,0 +1,808 @@
+{
+  "run": "v8f3_mid2_seq",
+  "viable": 238,
+  "top_test_positive": [
+    {
+      "buy_thr": 0.3,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.309832763098996,
+        "n_trades": 315,
+        "win_rate": 40.317460317460316,
+        "profit_factor": 0.8005157612220193
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.35,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.4,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.45,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.5,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.55,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.6,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.65,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.7,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.079438898245883,
+        "n_trades": 314,
+        "win_rate": 40.445859872611464,
+        "profit_factor": 0.8022460038956398
+      },
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.25,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -21.86367004233324,
+        "n_trades": 316,
+        "win_rate": 40.189873417721515,
+        "profit_factor": 0.7963868569343405
+      },
+      "test": {
+        "pnl": 13.860926915470145,
+        "n_trades": 339,
+        "win_rate": 41.00294985250738,
+        "profit_factor": 1.1151028437549426
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.2,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -22.75789116048685,
+        "n_trades": 320,
+        "win_rate": 40.625,
+        "profit_factor": 0.7903470480012841
+      },
+      "test": {
+        "pnl": 13.33927435278622,
+        "n_trades": 340,
+        "win_rate": 40.88235294117647,
+        "profit_factor": 1.110293201154586
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.15,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "val": {
+        "pnl": -22.46020067133867,
+        "n_trades": 323,
+        "win_rate": 40.24767801857585,
+        "profit_factor": 0.7944754479906825
+      },
+      "test": {
+        "pnl": 12.39345595479233,
+        "n_trades": 341,
+        "win_rate": 40.76246334310851,
+        "profit_factor": 1.1016777333006402
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.15,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.2,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.25,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.3,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.35,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.4,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.45,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    },
+    {
+      "buy_thr": 0.5,
+      "sell_thr": 0.4,
+      "mag_thr": 0.65,
+      "val": {
+        "pnl": 0.9106679891565932,
+        "n_trades": 4,
+        "win_rate": 25.0,
+        "profit_factor": 1.5550978506753788
+      },
+      "test": {
+        "pnl": 5.431663095117017,
+        "n_trades": 8,
+        "win_rate": 62.5,
+        "profit_factor": 12.792614995710444
+      },
+      "recent": {
+        "pnl": 0.0,
+        "n_trades": 0,
+        "win_rate": 0.0,
+        "profit_factor": 0.0
+      }
+    }
+  ],
+  "top_recent_live": [
+    {
+      "buy_thr": 0.3,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.35,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.4,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.45,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.5,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.55,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.6,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.65,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.7,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 14.174705751220017,
+        "n_trades": 338,
+        "win_rate": 41.124260355029584,
+        "profit_factor": 1.1180160112155029
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.25,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 13.860926915470145,
+        "n_trades": 339,
+        "win_rate": 41.00294985250738,
+        "profit_factor": 1.1151028437549426
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.2,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 13.33927435278622,
+        "n_trades": 340,
+        "win_rate": 40.88235294117647,
+        "profit_factor": 1.110293201154586
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.15,
+      "sell_thr": 0.3,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 12.39345595479233,
+        "n_trades": 341,
+        "win_rate": 40.76246334310851,
+        "profit_factor": 1.1016777333006402
+      },
+      "recent": {
+        "pnl": 0.5842193018381181,
+        "n_trades": 7,
+        "win_rate": 28.57142857142857,
+        "profit_factor": 1.3376311842509976
+      }
+    },
+    {
+      "buy_thr": 0.3,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.35,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.4,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.45,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.5,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.55,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.6,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    },
+    {
+      "buy_thr": 0.65,
+      "sell_thr": 0.45,
+      "mag_thr": 0.5,
+      "test": {
+        "pnl": 4.991969729285074,
+        "n_trades": 80,
+        "win_rate": 38.75,
+        "profit_factor": 1.224534771588366
+      },
+      "recent": {
+        "pnl": 0.6257975742352073,
+        "n_trades": 3,
+        "win_rate": 33.33333333333333,
+        "profit_factor": 2.577919167518905
+      }
+    }
+  ]
+}

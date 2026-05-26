@@ -1,0 +1,41 @@
+{
+  "version": "v8f2_smoke_c",
+  "dir_thr": 0.2,
+  "mag_thr": 0.6,
+  "test": {
+    "pnl": 3.8214972546154513,
+    "n_trades": 206,
+    "win_rate": 45.63106796116505,
+    "profit_factor": 1.0448852793901917
+  },
+  "recent": {
+    "pnl": -1.9804754324401301,
+    "n_trades": 5,
+    "win_rate": 0.0,
+    "profit_factor": 0.0
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  },
+  "target_cfg": {
+    "dir_hold_weight": 0.15,
+    "dir_active_weight": 1.0,
+    "mag_scale": 0.9,
+    "mag_shift": 1.5,
+    "mag_time_decay": 0.35,
+    "mag_hold_target": 0.0,
+    "w_dir": 1.0,
+    "w_mag": 1.0,
+    "w_vol": 0.2,
+    "recency_lambda": 1.5
+  },
+  "arch": {
+    "seq_len": 48,
+    "gru_hidden": 32
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "v5b_softq_loose10",
+  "seq_len": 48,
+  "trade_pre": 1,
+  "trade_post": 1,
+  "best_val_f1": 0.39742084212998136,
+  "best_wr_strategy": "Ens v5b_softq_loose10(0.30)+v3m",
+  "best_wr_thr": 0.53,
+  "best_wr_test": 100.0,
+  "best_wr_pnl": 1.8868174023357938,
+  "best_pnl_strategy": "Ens v5b_softq_loose10(0.30)+v3m",
+  "best_pnl_thr": 0.53,
+  "best_pnl_test": 1.8868174023357938,
+  "best_pnl_wr": 100.0,
+  "expert_test_pnl": 396.8024304047683,
+  "expert_test_wr": 86.19246861924687
+}

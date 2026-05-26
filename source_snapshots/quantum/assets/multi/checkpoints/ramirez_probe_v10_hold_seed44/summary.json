@@ -1,0 +1,29 @@
+{
+  "version": "ramirez_probe_v10_hold_seed44",
+  "buy_thr": 0.65,
+  "sell_thr": 0.55,
+  "arch": "v10",
+  "sim_mode": "hold",
+  "hold_bars": 12,
+  "select_mode": "forward_prod",
+  "threshold_mode": "absolute",
+  "best_val_metric": -162.8353,
+  "status": "rejected",
+  "select_quality": {
+    "ppt_weight": 0.0,
+    "pf_weight": 0.0,
+    "consensus_penalty": 0.0
+  },
+  "test": {
+    "pnl": 2.3904,
+    "n_trades": 18,
+    "win_rate": 44.44,
+    "profit_factor": 0.0
+  },
+  "recent": {
+    "pnl": 0.0,
+    "n_trades": 0,
+    "win_rate": 0.0,
+    "profit_factor": 0.0
+  }
+}

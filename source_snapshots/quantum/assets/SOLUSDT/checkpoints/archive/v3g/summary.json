@@ -1,0 +1,13 @@
+{
+  "version": "3g",
+  "n_features": 17,
+  "source_il": "v3f",
+  "best_il_pnl": 4.672553820582209,
+  "best_il_thr": 0.55,
+  "best_p1_pnl": 19.783345470330744,
+  "best_p1_thr": 0.75,
+  "best_p2_pnl": 15.71456933083931,
+  "best_p2_thr": 0.77,
+  "expert_pnl": 2683.356328087948,
+  "pct_expert": 0.5856311055802598
+}

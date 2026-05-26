@@ -1,0 +1,138 @@
+{
+  "version": "v3s",
+  "x_threshold": 0.005,
+  "n_forward": 12,
+  "single_best_pf_thr": 0.75,
+  "single_best_pf_test": {
+    "pnl": -5.008410103989036,
+    "n_trades": 26,
+    "win_rate": 57.692307692307686,
+    "profit_factor": 0.7007144282275608,
+    "avg_win": 0.7817428243225908,
+    "avg_loss": 1.521322951711628
+  },
+  "single_best_freq_thr": 0.635,
+  "single_best_freq_test": {
+    "pnl": -18.9128627711151,
+    "n_trades": 291,
+    "win_rate": 52.92096219931272,
+    "profit_factor": 0.7861246385000106,
+    "avg_win": 0.4514058696965508,
+    "avg_loss": 0.645469829959008
+  },
+  "best_pf_ensemble": {
+    "weight": 0.3,
+    "pf_thr": 0.675,
+    "pf_test": {
+      "pnl": 10.431155266699989,
+      "n_trades": 41,
+      "win_rate": 68.29268292682927,
+      "profit_factor": 1.6889267973088655,
+      "avg_win": 0.9132972019273702,
+      "avg_loss": 1.1647051067127945
+    },
+    "freq_thr": 0.56,
+    "freq_test": {
+      "pnl": -11.635808569990559,
+      "n_trades": 241,
+      "win_rate": 47.30290456431535,
+      "profit_factor": 0.8508336364355458,
+      "avg_win": 0.5821909694382408,
+      "avg_loss": 0.6142171581570871
+    }
+  },
+  "best_freq_ensemble": {
+    "weight": 0.5,
+    "pf_thr": 0.7,
+    "pf_test": {
+      "pnl": 6.5847346505606765,
+      "n_trades": 27,
+      "win_rate": 74.07407407407408,
+      "profit_factor": 1.4090029622887403,
+      "avg_win": 1.134210688427159,
+      "avg_loss": 2.2999255882832266
+    },
+    "freq_thr": 0.57,
+    "freq_test": {
+      "pnl": -8.07434004397868,
+      "n_trades": 281,
+      "win_rate": 53.02491103202846,
+      "profit_factor": 0.9086251200599748,
+      "avg_win": 0.5388633998886091,
+      "avg_loss": 0.6694317168741037
+    }
+  },
+  "all_ensemble_results": [
+    {
+      "weight": 0.3,
+      "pf_thr": 0.675,
+      "pf_test": {
+        "pnl": 10.431155266699989,
+        "n_trades": 41,
+        "win_rate": 68.29268292682927,
+        "profit_factor": 1.6889267973088655,
+        "avg_win": 0.9132972019273702,
+        "avg_loss": 1.1647051067127945
+      },
+      "freq_thr": 0.56,
+      "freq_test": {
+        "pnl": -11.635808569990559,
+        "n_trades": 241,
+        "win_rate": 47.30290456431535,
+        "profit_factor": 0.8508336364355458,
+        "avg_win": 0.5821909694382408,
+        "avg_loss": 0.6142171581570871
+      }
+    },
+    {
+      "weight": 0.5,
+      "pf_thr": 0.7,
+      "pf_test": {
+        "pnl": 6.5847346505606765,
+        "n_trades": 27,
+        "win_rate": 74.07407407407408,
+        "profit_factor": 1.4090029622887403,
+        "avg_win": 1.134210688427159,
+        "avg_loss": 2.2999255882832266
+      },
+      "freq_thr": 0.57,
+      "freq_test": {
+        "pnl": -8.07434004397868,
+        "n_trades": 281,
+        "win_rate": 53.02491103202846,
+        "profit_factor": 0.9086251200599748,
+        "avg_win": 0.5388633998886091,
+        "avg_loss": 0.6694317168741037
+      }
+    },
+    {
+      "weight": 0.7,
+      "pf_thr": 0.71,
+      "pf_test": {
+        "pnl": -3.4206914040141214,
+        "n_trades": 27,
+        "win_rate": 55.55555555555556,
+        "profit_factor": 0.8225398279272405,
+        "avg_win": 1.0570089750228062,
+        "avg_loss": 1.6063188357796854
+      },
+      "freq_thr": 0.6,
+      "freq_test": {
+        "pnl": -3.722166323734882,
+        "n_trades": 237,
+        "win_rate": 52.742616033755276,
+        "profit_factor": 0.9497226435765376,
+        "avg_win": 0.5624839318973475,
+        "avg_loss": 0.6610058733116381
+      }
+    }
+  ],
+  "expert_test": {
+    "pnl": 4037.1310185210214,
+    "n_trades": 7118,
+    "win_rate": 88.56420342792919,
+    "profit_factor": 87.682947168984,
+    "avg_win": 0.6477957726166159,
+    "avg_loss": 0.0572156413441384
+  }
+}

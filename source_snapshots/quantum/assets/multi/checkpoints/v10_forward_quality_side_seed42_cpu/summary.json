@@ -1,0 +1,20 @@
+{
+  "version": "v10_forward_quality_side_seed42_cpu",
+  "buy_thr": 0.55,
+  "sell_thr": 0.6,
+  "arch": "v10",
+  "sim_mode": "position",
+  "hold_bars": 12,
+  "test": {
+    "pnl": -119.34,
+    "n_trades": 80,
+    "win_rate": 60.0,
+    "profit_factor": 0.7627
+  },
+  "recent": {
+    "pnl": 53.0793,
+    "n_trades": 9,
+    "win_rate": 44.44,
+    "profit_factor": 4.5574
+  }
+}

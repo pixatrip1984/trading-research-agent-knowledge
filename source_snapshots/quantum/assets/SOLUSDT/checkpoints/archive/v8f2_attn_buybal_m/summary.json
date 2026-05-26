@@ -1,0 +1,50 @@
+{
+  "version": "v8f2_attn_buybal_m",
+  "dir_thr": 0.4,
+  "mag_thr": 0.6,
+  "test": {
+    "pnl": -23.65107967112715,
+    "n_trades": 96,
+    "win_rate": 53.125,
+    "profit_factor": 0.7086478914021219
+  },
+  "recent": {
+    "pnl": -0.30445407270383384,
+    "n_trades": 4,
+    "win_rate": 25.0,
+    "profit_factor": 0.7352623832743391
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  },
+  "target_cfg": {
+    "dir_hold_weight": 0.25,
+    "dir_active_weight": 1.0,
+    "mag_scale": 0.9,
+    "mag_shift": 1.25,
+    "mag_time_decay": 0.35,
+    "mag_hold_target": 0.0,
+    "mag_hold_weight": 0.9,
+    "mag_active_weight": 1.05,
+    "dir_buy_weight": 1.5,
+    "dir_sell_weight": 1.0,
+    "w_dir": 1.0,
+    "w_mag": 0.8,
+    "w_vol": 0.2,
+    "recency_lambda": 2.0,
+    "class_balance_power": 0.5,
+    "buy_sample_mult": 1.35,
+    "sell_sample_mult": 1.0,
+    "hold_sample_mult": 0.85
+  },
+  "arch": {
+    "seq_len": 48,
+    "gru_hidden": 32,
+    "pooling": "attn"
+  }
+}

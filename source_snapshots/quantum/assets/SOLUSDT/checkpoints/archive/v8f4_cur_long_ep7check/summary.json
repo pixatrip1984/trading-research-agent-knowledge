@@ -1,0 +1,25 @@
+{
+  "version": "v8f4_cur_long_ep7check",
+  "buy_thr": 0.8,
+  "sell_thr": 0.8,
+  "test": {
+    "pnl": -18.097619662214697,
+    "n_trades": 243,
+    "win_rate": 42.38683127572017,
+    "profit_factor": 0.8465515318943422
+  },
+  "recent": {
+    "pnl": -0.08511094211593218,
+    "n_trades": 4,
+    "win_rate": 25.0,
+    "profit_factor": 0.9211206582759147
+  },
+  "label_cfg": {
+    "vol_lookback": 288,
+    "timeout_bars": 12,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007
+  }
+}

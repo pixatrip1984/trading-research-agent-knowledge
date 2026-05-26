@@ -1,0 +1,11 @@
+{
+  "version": "3o",
+  "best_wr_strategy": "Ens v3o(0.3)+v3m",
+  "best_wr_test": 65.9090909090909,
+  "best_wr_pnl": 13.777232439211843,
+  "best_pnl_strategy": "Ens v3o(0.3)+v3m",
+  "best_pnl_test": 13.777232439211843,
+  "best_pnl_wr": 65.9090909090909,
+  "best_ckpt_epoch": 30,
+  "expert_test_pnl": 2683.356328087948
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oraculo Polymarket"
+  short_description: "Oraculo con Polymarket y memoria Obsidian"
+  default_prompt: "Use $oraculo-polymarket para recolectar mercados de Polymarket, escribir memoria Obsidian y analizar relaciones geopoliticas."

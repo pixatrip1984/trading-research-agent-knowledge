@@ -1,0 +1,94 @@
+{
+  "version": "v8f1_tb_t18_b",
+  "best_buy_thr": 0.6,
+  "best_sell_thr": 0.55,
+  "feature_cols": [
+    "ret_1",
+    "ret_6",
+    "ret_12",
+    "ret_24",
+    "ret_48",
+    "ret_288",
+    "vol_12",
+    "vol_48",
+    "rsi_14",
+    "bb_pos",
+    "vol_z50",
+    "delta_ratio",
+    "price_pos_288",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "hl_range",
+    "ret_96",
+    "ret_144",
+    "v3m_score",
+    "v3m_abs",
+    "tb_sigma_h"
+  ],
+  "config": {
+    "data_start": "2022-01-01",
+    "vol_lookback": 288,
+    "timeout_bars": 18,
+    "tp_mult": 1.25,
+    "sl_mult": 1.0,
+    "sigma_floor": 0.001,
+    "sigma_cap": 0.007,
+    "h1": 128,
+    "h2": 64,
+    "dropout": 0.1,
+    "recency_lambda": 1.0,
+    "class_balance_power": 0.5,
+    "hold_weight_mult": 1.0
+  },
+  "label_stats": {
+    "train": {
+      "SELL": 33139,
+      "HOLD": 23712,
+      "BUY": 23149
+    },
+    "val": {
+      "SELL": 5930,
+      "HOLD": 6112,
+      "BUY": 3958
+    },
+    "test": {
+      "SELL": 17363,
+      "HOLD": 20590,
+      "BUY": 11312
+    },
+    "recent": {
+      "SELL": 1084,
+      "HOLD": 2213,
+      "BUY": 736
+    }
+  },
+  "sigma_stats": {
+    "train_mean": 0.006911275442689657,
+    "train_median": 0.007024557329714298,
+    "val_mean": 0.006713798735290766,
+    "test_mean": 0.006612101569771767
+  },
+  "val_macro_f1": 0.41140207431762077,
+  "test_macro_f1": 0.43577753654075374,
+  "recent_macro_f1": 0.3789619682809535,
+  "val": {
+    "pnl": 19.89799768047618,
+    "n_trades": 69,
+    "win_rate": 47.82608695652174,
+    "profit_factor": 2.4884580759302306
+  },
+  "test": {
+    "pnl": -36.883365536021756,
+    "n_trades": 205,
+    "win_rate": 40.97560975609756,
+    "profit_factor": 0.4960471983390808
+  },
+  "recent": {
+    "pnl": -0.28053152480293875,
+    "n_trades": 6,
+    "win_rate": 50.0,
+    "profit_factor": 0.728721701035002
+  }
+}

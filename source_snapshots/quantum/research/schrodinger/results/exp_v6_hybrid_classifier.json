@@ -1,0 +1,123 @@
+{
+  "folds": [
+    {
+      "fold": "A",
+      "n_train": 61,
+      "n_test": 24,
+      "n_tr_short": 14,
+      "n_te_long": 22,
+      "n_te_short": 2,
+      "auc_v5b": 0.5385,
+      "auc_v6": 0.6643,
+      "pnl_v5b": 26.92,
+      "pnl_v6": 83.42,
+      "delta": 56.5
+    },
+    {
+      "fold": "B",
+      "n_train": 85,
+      "n_test": 28,
+      "n_tr_short": 16,
+      "n_te_long": 17,
+      "n_te_short": 11,
+      "auc_v5b": 0.7135,
+      "auc_v6": 0.7292,
+      "pnl_v5b": 83.95,
+      "pnl_v6": 121.46,
+      "delta": 37.51
+    },
+    {
+      "fold": "C",
+      "n_train": 113,
+      "n_test": 38,
+      "n_tr_short": 27,
+      "n_te_long": 27,
+      "n_te_short": 11,
+      "auc_v5b": 0.6955,
+      "auc_v6": 0.6923,
+      "pnl_v5b": 456.63,
+      "pnl_v6": 481.47,
+      "delta": 24.84
+    },
+    {
+      "fold": "D",
+      "n_train": 151,
+      "n_test": 9,
+      "n_tr_short": 38,
+      "n_te_long": 6,
+      "n_te_short": 3,
+      "auc_v5b": 0.7778,
+      "auc_v6": 0.6667,
+      "pnl_v5b": -75.21,
+      "pnl_v6": -89.71,
+      "delta": -14.5
+    }
+  ],
+  "config": {
+    "w_equil": 168,
+    "w_laplace": 48,
+    "z_entry": 1.6,
+    "z_exit": 0.3,
+    "z_sl": 1.5,
+    "vol_cap": 2.5,
+    "tunnel_bars": 6,
+    "tunnel_thr": 2.5,
+    "drift_thr": 1.5,
+    "w_trend": 720,
+    "eq_vel_thr": 0.2,
+    "eq_vel_win": 24,
+    "short_mom_thr": 0.5,
+    "w_mom": 48
+  },
+  "architecture": {
+    "gb_unified_features": [
+      "lz_price",
+      "eq_velocity",
+      "quantum_drift",
+      "vol_ratio",
+      "V_qho",
+      "b_price",
+      "k_t_rel",
+      "qdrift_48",
+      "qdrift_168",
+      "qdrift_336",
+      "mom_24",
+      "mom_168",
+      "lz_min_24",
+      "lz_min_168",
+      "direction"
+    ],
+    "gb_short_features": [
+      "lz_price",
+      "eq_velocity",
+      "quantum_drift",
+      "vol_ratio",
+      "V_qho",
+      "b_price",
+      "k_t_rel",
+      "qdrift_48",
+      "qdrift_168",
+      "qdrift_336",
+      "mom_24",
+      "mom_168",
+      "lz_min_24",
+      "lz_min_168"
+    ],
+    "sizing": {
+      "prob_ref": 0.55,
+      "min_mult": 0.25,
+      "max_mult": 2.0
+    }
+  },
+  "global_stats": {
+    "total_v5b": 492.29,
+    "total_v6": 596.64,
+    "delta_total": 104.35,
+    "folds_pos_v5b": 3,
+    "folds_pos_v6": 3,
+    "folds_improved": 3,
+    "mean_auc_v5b": 0.6813,
+    "mean_auc_v6": 0.6881,
+    "decision": "CONFIRMADO \u2705 \u2014 v6 hybrid mejora v5b en total y en \u22653/4 folds. Nuevo mejor modelo: v6 (+596.64)."
+  }
+}
